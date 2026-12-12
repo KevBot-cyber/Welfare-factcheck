@@ -1,12 +1,12 @@
 {
-  "totalIncidents": 4,
+  "totalIncidents": 5,
   "byTerm": {
     "not disabled": 1,
-    "welfare bill": 3
+    "welfare bill": 4
   },
   "byCategory": {
     "Fake_Disability_Malingering": 1,
-    "Economic_Scapegoating_Bill": 3
+    "Economic_Scapegoating_Bill": 4
   },
   "incidents": [
     {
@@ -16,6 +16,14 @@
       "link": "https://www.disabilitynewsservice.com/message-from-members-of-pip-review-to-ministers-remove-barriers-not-disabled-peoples-benefits/",
       "date": "2026-12-10T17:50:36.000Z",
       "source": "DNS"
+    },
+    {
+      "term": "welfare bill",
+      "category": "Economic_Scapegoating_Bill",
+      "title": "Keralam assembly passes Sidharthan Prohibition of Ragging and Student Welfare Bill - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYWp4Mm9RN1NkRVZxOE9iZFhObzNteFFfNTdnQlR2QkR5Zkd6MHJWQTBYTjFmRE8wMTdadUNyVlBJM2hVQ0htcDgyb2JtRzVzZ3N1QzNhcHVpVHo1YWVEZUw1QUxWNnRvNlNkNDdUS2tzRzJ0eUQtbEJYMzAxSWM2TTFEck5MR013NTR2S3NRQVJKZEtDNndFMUFiZGJuY2Nuck01bVNCM1FyaDFxTXBFOXlTaWw2alNRTEVnVmx3X0lSRV9OSnIzWWZnVjk0a2JfQzlCM0VjYTJGRl96bGU5akJ2QzFFanpSaFJsbEUtdXBmdUYzQVRjbFg5dEbSAYICQVVfeXFMTnFQbUQwV2VIRHBvVGNvcFRWaG56TE9IMkJ1ejlIQlg3SkNpa0gwVzEtaFptT2ctZ1ctVmJnX2FxYlQwc3hXcGlfYkE3MF9vVUpsNHhQRzYxRm5jbFIxc0tjdkYzZlk2Vnk4dHl5eXJ4TXdNUjJJUkFXTGJjRl9qY2dfdjVxNXNfbVRnUzVGMUVfclc5Y09wQVV4aVBIZmJZZHVZLWJuWFhlM3NicjVsejR2Z2F4TDNOdVo2bHNiX2p1OWUtcjg3aXRBUjMwZGhHcXFlYkRLTXdtSWVJSWJMTlM1Y0JoN3loeDNsMUNJQkx0NXMxa1JUTjhJQmttU25QRld3?oc=5",
+      "date": "2026-12-07T17:26:00.000Z",
+      "source": "Google News"
     },
     {
       "term": "welfare bill",
@@ -110,6 +118,17 @@
       "ago": "3d ago"
     },
     {
+      "id": "CBMi_AFBVV95cUxQYWp4Mm9RN1NkRVZxOE9iZFhObzNteFFfNTdnQlR2QkR5Zkd6MHJWQTBYTjFmRE8wMTdadUNyVlBJM2hVQ0htcDgyb2JtRzVzZ3N1QzNhcHVpVHo1YWVEZUw1QUxWNnRvNlNkNDdUS2tzRzJ0eUQtbEJYMzAxSWM2TTFEck5MR013NTR2S3NRQVJKZEtDNndFMUFiZGJuY2Nuck01bVNCM1FyaDFxTXBFOXlTaWw2alNRTEVnVmx3X0lSRV9OSnIzWWZnVjk0a2JfQzlCM0VjYTJGRl96bGU5akJ2QzFFanpSaFJsbEUtdXBmdUYzQVRjbFg5dEbSAYICQVVfeXFMTnFQbUQwV2VIRHBvVGNvcFRWaG56TE9IMkJ1ejlIQlg3SkNpa0gwVzEtaFptT2ctZ1ctVmJnX2FxYlQwc3hXcGlfYkE3MF9vVUpsNHhQRzYxRm5jbFIxc0tjdkYzZlk2Vnk4dHl5eXJ4TXdNUjJJUkFXTGJjRl9qY2dfdjVxNXNfbVRnUzVGMUVfclc5Y09wQVV4aVBIZmJZZHVZLWJuWFhlM3NicjVsejR2Z2F4TDNOdVo2bHNiX2p1OWUtcjg3aXRBUjMwZGhHcXFlYkRLTXdtSWVJSWJMTlM1Y0JoN3loeDNsMUNJQkx0NXMxa1JUTjhJQmttU25QRld3",
+      "title": "Keralam assembly passes Sidharthan Prohibition of Ragging and Student Welfare Bill - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYWp4Mm9RN1NkRVZxOE9iZFhObzNteFFfNTdnQlR2QkR5Zkd6MHJWQTBYTjFmRE8wMTdadUNyVlBJM2hVQ0htcDgyb2JtRzVzZ3N1QzNhcHVpVHo1YWVEZUw1QUxWNnRvNlNkNDdUS2tzRzJ0eUQtbEJYMzAxSWM2TTFEck5MR013NTR2S3NRQVJKZEtDNndFMUFiZGJuY2Nuck01bVNCM1FyaDFxTXBFOXlTaWw2alNRTEVnVmx3X0lSRV9OSnIzWWZnVjk0a2JfQzlCM0VjYTJGRl96bGU5akJ2QzFFanpSaFJsbEUtdXBmdUYzQVRjbFg5dEbSAYICQVVfeXFMTnFQbUQwV2VIRHBvVGNvcFRWaG56TE9IMkJ1ejlIQlg3SkNpa0gwVzEtaFptT2ctZ1ctVmJnX2FxYlQwc3hXcGlfYkE3MF9vVUpsNHhQRzYxRm5jbFIxc0tjdkYzZlk2Vnk4dHl5eXJ4TXdNUjJJUkFXTGJjRl9qY2dfdjVxNXNfbVRnUzVGMUVfclc5Y09wQVV4aVBIZmJZZHVZLWJuWFhlM3NicjVsejR2Z2F4TDNOdVo2bHNiX2p1OWUtcjg3aXRBUjMwZGhHcXFlYkRLTXdtSWVJSWJMTlM1Y0JoN3loeDNsMUNJQkx0NXMxa1JUTjhJQmttU25QRld3?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-07T17:26:00.000Z",
+      "summary": "Keralam assembly passes Sidharthan Prohibition of Ragging and Student Welfare Bill  The Times of India",
+      "category": "Budget",
+      "ago": "4d ago"
+    },
+    {
       "id": "CBMilgFBVV95cUxPeE11X1kyUEpVb3hvMVByNFdPZF9jemdkUU9HaWVJTUhON3FWUVc4UEpkNFRESkt0VS1hdmxoRjJvTWQ2QWtDY21FR3NnczJOOGx5TWFmZEwxVkRWejJuU1dDbnpMTDg0T0p3QXdmVU1RU211Y0RqaHotUjlRN2NyUGQ2WEVXa1pmVTE4NWtON3lZUFZXMmc",
       "title": "DWP restores more key services after website hit by cyber attack - The Independent",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeE11X1kyUEpVb3hvMVByNFdPZF9jemdkUU9HaWVJTUhON3FWUVc4UEpkNFRESkt0VS1hdmxoRjJvTWQ2QWtDY21FR3NnczJOOGx5TWFmZEwxVkRWejJuU1dDbnpMTDg0T0p3QXdmVU1RU211Y0RqaHotUjlRN2NyUGQ2WEVXa1pmVTE4NWtON3lZUFZXMmc?oc=5",
@@ -163,6 +182,17 @@
       "summary": "MPs press UK government to act on DWP prosecution review pledge  Computer Weekly",
       "category": "DWP",
       "ago": "1d ago"
+    },
+    {
+      "id": "CBMijgFBVV95cUxNbk5KVjZjTUhDMW14QXVVRkNiWlZjSkVteWhMS2dRZ1VVck93OUMweXV0bkplMWVXQjhiV1VmMlNyMXZPbk5KMjlhWGs0bEczSE90ZzZnSVZadkVXMUdabHprWUQ5aTRBM0RIdmVWUGlBenFUWlBWbEwzMU5ZU2JvRk45OFpHZUlYMnczMktR0gGTAUFVX3lxTE90Rml3UTdSYkt0Q29ZQi0yNFNyb0JydF9fa216WlN6akwzb3h4S3hfbk9VUE1mYlMtdmdqcXJwWTBGSDBLNU5MMDVUSncxbURmV25GQ3pYQkFGT2JTSm4wWTUxRjRyR0hJejJydnoyMTB1OFZjcHc1Mnh5RUR4ZmJST1cxbE5ER1c3dW41VUt5NjBDOA",
+      "title": "UK households handed £25 per week by DWP in December with code on bank statement - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbk5KVjZjTUhDMW14QXVVRkNiWlZjSkVteWhMS2dRZ1VVck93OUMweXV0bkplMWVXQjhiV1VmMlNyMXZPbk5KMjlhWGs0bEczSE90ZzZnSVZadkVXMUdabHprWUQ5aTRBM0RIdmVWUGlBenFUWlBWbEwzMU5ZU2JvRk45OFpHZUlYMnczMktR0gGTAUFVX3lxTE90Rml3UTdSYkt0Q29ZQi0yNFNyb0JydF9fa216WlN6akwzb3h4S3hfbk9VUE1mYlMtdmdqcXJwWTBGSDBLNU5MMDVUSncxbURmV25GQ3pYQkFGT2JTSm4wWTUxRjRyR0hJejJydnoyMTB1OFZjcHc1Mnh5RUR4ZmJST1cxbE5ER1c3dW41VUt5NjBDOA?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-03T08:00:00.000Z",
+      "summary": "UK households handed £25 per week by DWP in December with code on bank statement  Daily Express",
+      "category": "DWP",
+      "ago": "9d ago"
     },
     {
       "id": "CBMiigFBVV95cUxNaVk5Njd5UnlkZGVIZG55cHdYZG92cVMtT3ZCdlNPOVRvMm41V1lXOVRkR0pkX2J2M2FRekdic0dHVXNPdHVXUzRYQXU5bmE5YnYxR0hyRHJ0dXlWVnY0enlGaGYtbEpOZmRTd05IVGl3V1NSSFNrclg0dXVSdUN0aDdmdHV5RzluaUE",
@@ -240,6 +270,17 @@
       "summary": "Legal aid: Temporary arrangements for DWP benefit checks  GOV.UK",
       "category": "DWP",
       "ago": "1d ago"
+    },
+    {
+      "id": "CBMipAFBVV95cUxNYlA0R05QNk5DRnY4X0RTeHQzbkVxT2w3QkhwaVBPcnp1Z0FTbjFPN3VaQUZWOTYwNEVmaEo2SThGeGt4TFJLS2ZMUnJILVVSbTFvTEdLakNsYm9vaDZ2V3Nzdl9mVFB6ZGJxRjFqMDc3WWR3V0dqVVEzX2x4RUVwekZsX2ozN1pyTUZLT3c1TUZsWVNkYkE3bzN5LV9ucHpJQzNjbw",
+      "title": "DWP confirms what claimants affected by cyber attack should do - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYlA0R05QNk5DRnY4X0RTeHQzbkVxT2w3QkhwaVBPcnp1Z0FTbjFPN3VaQUZWOTYwNEVmaEo2SThGeGt4TFJLS2ZMUnJILVVSbTFvTEdLakNsYm9vaDZ2V3Nzdl9mVFB6ZGJxRjFqMDc3WWR3V0dqVVEzX2x4RUVwekZsX2ozN1pyTUZLT3c1TUZsWVNkYkE3bzN5LV9ucHpJQzNjbw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-01T08:00:00.000Z",
+      "summary": "DWP confirms what claimants affected by cyber attack should do  The Independent",
+      "category": "DWP",
+      "ago": "11d ago"
     },
     {
       "id": "CBMivwFBVV95cUxQUlBsLS1wVG5yWllVaFl3NkhrN3RBMWJENS1jV1FyLXZudVc2Yl84QmtITi1IckpiRnB1N01idVh2S2ZDMnN5NlBfQzNzdzJBbklodGNBbktxZUUxdjBUTWRaOTc1ZmJOQzVOWkxDbkxiaG1NNVIyZjdUWEdYVU96S1ZSZEdnR2VYNVpOUFZ6YXVzQm9BeFRTWGdLbV9lNGpqS0lFQkFMRnl4S2p3b3VkZ0ltalhZb1NWRU1KdWdHSQ",
@@ -1109,40 +1150,7 @@
       "summary": "Five things we learned from major review into ‘not fit for purpose’ PIP system  The Independent",
       "category": "PIP",
       "ago": "17d ago"
-    },
-    {
-      "id": "CBMizgFBVV95cUxPTU1zTzZmZmp1a0ZBMWw1UmdLb2FtRWczNENTOVRfRnN1WkgwNmpfX0hFdXE4cnZaRVNtZ19VcVJIQUJfd09lTW5ES1NBNHV4U25JTXRFQ2tseG4zc0I0NG5QcVdMR21FeDNvTW01Q0hFSjdWemNwdWhTS0Q0Slp6U2ZIdHFONlJCVEYxVU4wMFBpUElfQk9mX1V6UXZ0U2FzSkswVUdDNHYtSzAxNFQ1bEtTYmZoc3Z2Mkpna3BiNHlab2x4RjYtemwxMWxfUQ",
-      "title": "Tuesday briefing: The fight over Pip – what happens when two reviews want different things? - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTU1zTzZmZmp1a0ZBMWw1UmdLb2FtRWczNENTOVRfRnN1WkgwNmpfX0hFdXE4cnZaRVNtZ19VcVJIQUJfd09lTW5ES1NBNHV4U25JTXRFQ2tseG4zc0I0NG5QcVdMR21FeDNvTW01Q0hFSjdWemNwdWhTS0Q0Slp6U2ZIdHFONlJCVEYxVU4wMFBpUElfQk9mX1V6UXZ0U2FzSkswVUdDNHYtSzAxNFQ1bEtTYmZoc3Z2Mkpna3BiNHlab2x4RjYtemwxMWxfUQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-24T06:46:21.000Z",
-      "summary": "Tuesday briefing: The fight over Pip – what happens when two reviews want different things?  The Guardian",
-      "category": "PIP",
-      "ago": "0d ago"
-    },
-    {
-      "id": "CBMiXkFVX3lxTE5DMTEzZTJkYW5PYmhWc0xsZ0xPWUctdGNkNnlYWDdLUDNmYXQ2OXVsWkNIRE5jcE14YV9IZTJlWkJRUnpRWnNFbmpjcjFRNm45YTFBNzZWakFpcktLWmc",
-      "title": "Timms report to suggest faster Pip payments for some disabled people - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMTEzZTJkYW5PYmhWc0xsZ0xPWUctdGNkNnlYWDdLUDNmYXQ2OXVsWkNIRE5jcE14YV9IZTJlWkJRUnpRWnNFbmpjcjFRNm45YTFBNzZWakFpcktLWmc?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-24T00:53:31.000Z",
-      "summary": "Timms report to suggest faster Pip payments for some disabled people  BBC",
-      "category": "PIP",
-      "ago": "1d ago"
-    },
-    {
-      "id": "CBMi4AFBVV95cUxNZnNyMFNBd194R1BqUXFIQ0dUZEhqTkh6Y0Vxa3AyZGlKbUxnZy1vM0IwaGRwV0VGU1RTVU1tMUJOdExpWW5Md0JMczk5dlc0MnZHdlpTZ2VzUEhkWXFCRDd3dEpTMjhoYWxpRUJ3WWliLVhna2hMb2dlMFlUQWxYM2RnakotQS1IMG9nOUt4NzNEcm81SGdNQTJEOWVHWXp2MERNaDc0eEJqajFUMWV2MmFENmhzdUJTdmFQOTBsVFFVVzFBMTlZVjdtUkVRb1FRTFdVZ0QwVElLaHFVeDJzVw",
-      "title": "DWP also confirmed what temperature is required for the payment to be triggered 🥶 - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZnNyMFNBd194R1BqUXFIQ0dUZEhqTkh6Y0Vxa3AyZGlKbUxnZy1vM0IwaGRwV0VGU1RTVU1tMUJOdExpWW5Md0JMczk5dlc0MnZHdlpTZ2VzUEhkWXFCRDd3dEpTMjhoYWxpRUJ3WWliLVhna2hMb2dlMFlUQWxYM2RnakotQS1IMG9nOUt4NzNEcm81SGdNQTJEOWVHWXp2MERNaDc0eEJqajFUMWV2MmFENmhzdUJTdmFQOTBsVFFVVzFBMTlZVjdtUkVRb1FRTFdVZ0QwVElLaHFVeDJzVw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-23T19:01:16.000Z",
-      "summary": "DWP also confirmed what temperature is required for the payment to be triggered 🥶  Facebook",
-      "category": "DWP",
-      "ago": "0d ago"
     }
   ],
-  "lastUpdated": "2026-12-10T23:50:39.195Z"
+  "lastUpdated": "2026-12-12T00:17:24.874Z"
 }
