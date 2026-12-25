@@ -71,6 +71,39 @@
   ],
   "articles": [
     {
+      "id": "CBMimgFBVV95cUxOR1pxemt0VTRkMVRwUTlNTWVXaEhJMExOWm1QeDlUaUJOUVFoazZWSmJfY2JpX2xZb0JUY1FvSGlFU2U1OTlpekxJbHV5M19zT1Y0LXBYWDFjTmNaVjA1WF96RFR3NS1kc1JaQ1NPMkU5bzhxaFRGQ1BmUWllelZNalVHNVc4dE1VZ21yck9WanNNeWxzRFc0THZB0gGfAUFVX3lxTFBFVlpxUjhpT3ZLcHJ4d0dPUFczRHo2c0FFUzBlN2ppTWpmZ3U3Sk05UF9XeDdlVTdoOGVjUFNHV3FodHc1akFUenFBeVIyekswZGEta2ZMbzRaMFE1b2N1MnFxd2FqT2xMUTlXd25KQ0JIOFZTN0VRckUzdFh1eC1WWGRQN1RRV09KOFUxclYwM3NwSHhRdEwtVjhPWk1tbw",
+      "title": "DWP confirms Universal Credit boost for millions across UK - Wales Online",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1pxemt0VTRkMVRwUTlNTWVXaEhJMExOWm1QeDlUaUJOUVFoazZWSmJfY2JpX2xZb0JUY1FvSGlFU2U1OTlpekxJbHV5M19zT1Y0LXBYWDFjTmNaVjA1WF96RFR3NS1kc1JaQ1NPMkU5bzhxaFRGQ1BmUWllelZNalVHNVc4dE1VZ21yck9WanNNeWxzRFc0THZB0gGfAUFVX3lxTFBFVlpxUjhpT3ZLcHJ4d0dPUFczRHo2c0FFUzBlN2ppTWpmZ3U3Sk05UF9XeDdlVTdoOGVjUFNHV3FodHc1akFUenFBeVIyekswZGEta2ZMbzRaMFE1b2N1MnFxd2FqT2xMUTlXd25KQ0JIOFZTN0VRckUzdFh1eC1WWGRQN1RRV09KOFUxclYwM3NwSHhRdEwtVjhPWk1tbw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-24T12:03:00.000Z",
+      "summary": "DWP confirms Universal Credit boost for millions across UK  Wales Online",
+      "category": "UC",
+      "ago": "1d ago"
+    },
+    {
+      "id": "CBMimwFBVV95cUxNTkJFTks3NHNHblkxREREVS0wSnphQlVWbjhGTGMzN0VLS3lFQ0RvTGJuZmJ2Q3BXTnZVY2N6dU1yTjRaTFRyRTJIbnJiRFNtbTJQZzJaMk00RF8ySkhWMy0xamlNbFJRSUd6MXFwaEhKV2JnVkI2UkgxRDNacXNNS0MwN0JkZm81SER6djRNSHNNQ3I2N3Z0bHpiWQ",
+      "title": "Report: Trump to Sign Veterans Benefits Bill Monday - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkJFTks3NHNHblkxREREVS0wSnphQlVWbjhGTGMzN0VLS3lFQ0RvTGJuZmJ2Q3BXTnZVY2N6dU1yTjRaTFRyRTJIbnJiRFNtbTJQZzJaMk00RF8ySkhWMy0xamlNbFJRSUd6MXFwaEhKV2JnVkI2UkgxRDNacXNNS0MwN0JkZm81SER6djRNSHNNQ3I2N3Z0bHpiWQ?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-24T01:04:00.000Z",
+      "summary": "Report: Trump to Sign Veterans Benefits Bill Monday  Yahoo",
+      "category": "Budget",
+      "ago": "2d ago"
+    },
+    {
+      "id": "CBMiakFVX3lxTE5pLTNpalNFRlVabkJfa1d5dW55ZXdJZUxlR3pjaElKZFlWTlZlRFVuNkVFa0JUZGV2eFhDdEVkNjFYdUtyRWtaRlYxTGVybkRsdllTUTNfdFI2MWFaSWxLUUZPYy1HWXppSHc",
+      "title": "From robot doctors to bigger benefits bill: How AI will change work in the UK - The i Paper",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pLTNpalNFRlVabkJfa1d5dW55ZXdJZUxlR3pjaElKZFlWTlZlRFVuNkVFa0JUZGV2eFhDdEVkNjFYdUtyRWtaRlYxTGVybkRsdllTUTNfdFI2MWFaSWxLUUZPYy1HWXppSHc?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-23T10:00:00.000Z",
+      "summary": "From robot doctors to bigger benefits bill: How AI will change work in the UK  The i Paper",
+      "category": "Budget",
+      "ago": "2d ago"
+    },
+    {
       "id": "CBMipAFBVV95cUxPYkJXOVZUR1pxX2pXVjk1ckFmbVFtOTBWZEk4NmstWVNzMkJhTTdEQzA2MUE3ZU5oNUtDSkZrZ3Z4QmJBUEFhX3pvWTFuMTh6bDFBdFlQaFZKQXlhd3JqUGxhRWxOeDlHQ2E5bmlvVjJuTERmUGJMdG9ReVRoMldjQndfMkpLcVI0Q19sYmpWd21PSnUyU2ZEdGJhS3hYSW5Rc1pzSA",
       "title": "DWP confirms Christmas State Pension changes – check when your money will arrive - https://www.birmingham-now.co.uk/",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkJXOVZUR1pxX2pXVjk1ckFmbVFtOTBWZEk4NmstWVNzMkJhTTdEQzA2MUE3ZU5oNUtDSkZrZ3Z4QmJBUEFhX3pvWTFuMTh6bDFBdFlQaFZKQXlhd3JqUGxhRWxOeDlHQ2E5bmlvVjJuTERmUGJMdG9ReVRoMldjQndfMkpLcVI0Q19sYmpWd21PSnUyU2ZEdGJhS3hYSW5Rc1pzSA?oc=5",
@@ -148,6 +181,17 @@
       "ago": "0d ago"
     },
     {
+      "id": "CBMinAFBVV95cUxQd19KU1BzUzhDY0REaERJcVdyQi1PekdCNzNLQ09EUjZmeEE0ZHl3TzBOUG1rSlRpTHRsU19JaVNWdC02aWZzUURnM0FicTlYNFFnS2x0YjMtcS1ERU5qVDlyTFE1RXVWVno4Vk9wMzVSTzlNUmVBXzNzbGp1Wi11dmZwMFlVQW5ER0lqMFBEcnlZYWczcjRfSjN4NTM",
+      "title": "When Will Universal Credit, PIP and the State Pension Be Paid Over Christmas 2026? - fish4news.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd19KU1BzUzhDY0REaERJcVdyQi1PekdCNzNLQ09EUjZmeEE0ZHl3TzBOUG1rSlRpTHRsU19JaVNWdC02aWZzUURnM0FicTlYNFFnS2x0YjMtcS1ERU5qVDlyTFE1RXVWVno4Vk9wMzVSTzlNUmVBXzNzbGp1Wi11dmZwMFlVQW5ER0lqMFBEcnlZYWczcjRfSjN4NTM?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-21T16:26:31.000Z",
+      "summary": "When Will Universal Credit, PIP and the State Pension Be Paid Over Christmas 2026?  fish4news.co.uk",
+      "category": "PIP",
+      "ago": "4d ago"
+    },
+    {
       "id": "CBMiiAFBVV95cUxPODZQTzVMN0NtSWhtbFQ3NmFpeTVFYVNXaVpTZDI4VF9oQzFYSFZmeHBvdnNhVXR3NTNsTWl5c25Cc3ZyLUZ6Zl96S2ZFaU1tNzhPc0I4NGViMGtkdTNQRzdVSEt5bmNTSmFoRmN5TjRqbWEteDQzZFpiY05qckpPaGN4TktuVUMz",
       "title": "DWP benefit amounts for 2027 show above-inflation rise in Universal Credit - LBC",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPODZQTzVMN0NtSWhtbFQ3NmFpeTVFYVNXaVpTZDI4VF9oQzFYSFZmeHBvdnNhVXR3NTNsTWl5c25Cc3ZyLUZ6Zl96S2ZFaU1tNzhPc0I4NGViMGtkdTNQRzdVSEt5bmNTSmFoRmN5TjRqbWEteDQzZFpiY05qckpPaGN4TktuVUMz?oc=5",
@@ -179,6 +223,17 @@
       "summary": "UK households on PIP handed early £778 payment on Wednesday  Daily Express",
       "category": "PIP",
       "ago": "2d ago"
+    },
+    {
+      "id": "CBMipAFBVV95cUxOU2EzZFBhNHV2cTZfUDNidVBQWC1UQmpwbGpVYWotT2J0Mnkta0pDTU9sWkVjSmhHdHlzUG80dVlzYXhqdHBtNG1fanlZWE5YSEN4eXFEOFN0TV9FTU5yMXR0R3Q0cG9STVdtYThYTmdZNGFPc2FsQmxjUkx2NThTR09pUDlEWUpXZ2RtYlNIVTdaR3VYaFFicXdSSG9XdzhwNnFWMw",
+      "title": "Congress passes sweeping veterans benefits bill - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2EzZFBhNHV2cTZfUDNidVBQWC1UQmpwbGpVYWotT2J0Mnkta0pDTU9sWkVjSmhHdHlzUG80dVlzYXhqdHBtNG1fanlZWE5YSEN4eXFEOFN0TV9FTU5yMXR0R3Q0cG9STVdtYThYTmdZNGFPc2FsQmxjUkx2NThTR09pUDlEWUpXZ2RtYlNIVTdaR3VYaFFicXdSSG9XdzhwNnFWMw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-18T17:54:07.000Z",
+      "summary": "Congress passes sweeping veterans benefits bill  Yahoo",
+      "category": "Budget",
+      "ago": "7d ago"
     },
     {
       "id": "CBMif0FVX3lxTE9UM3hrVzZxWXJqSEMzSnB1MWo1SWg3MnJwWUhYaGZWNUVtclNCWHpLMEhVeVdVN3N1cXphbzA1Tm9YY05BV2MzTTh2RkdSclp0T29BUGk5emxNNmFBOWRGVThSN1p6N3JtM3cyUjZQTC1JN1lXQ3ZneW90cnVnN28",
@@ -566,6 +621,17 @@
       "ago": "11d ago"
     },
     {
+      "id": "CBMibkFVX3lxTFBaNlRDV21vUjFOR1JaVUZiZFFxWUY5akRqNWZIeDJlYlI0RG1RZHE1c0E2X2NralZPZ3ViUUF4MXVPZnVfN0lTZGJvRTljcEUxZDJRb28xYmx5YXgwVW1YMl9kX242cDVWc3hUamJ3",
+      "title": "Senators Revise Veterans Benefits Bill as Congress Weighs Passage - cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaNlRDV21vUjFOR1JaVUZiZFFxWUY5akRqNWZIeDJlYlI0RG1RZHE1c0E2X2NralZPZ3ViUUF4MXVPZnVfN0lTZGJvRTljcEUxZDJRb28xYmx5YXgwVW1YMl9kX242cDVWc3hUamJ3?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-11T16:03:24.000Z",
+      "summary": "Senators Revise Veterans Benefits Bill as Congress Weighs Passage  cwibc.co.id",
+      "category": "Budget",
+      "ago": "14d ago"
+    },
+    {
       "id": "CBMilAFBVV95cUxPZEdoZXdRTUZHOWFpdUFzWjJZVFBBTEo1SkY2bzlnZUJlRVd0OXVvQmh2cHU3X2NVV0lwdHBUZ0hacEJqNnBsZE9sY1V2c1g0SmdQOEMzM2w1UWF0V0o4VW1LM0w5NFJzcjdNQVNGMzZpN0dnWXZhaE9DSlRYdm13OWxEbzVON3ZlMlpyRUNQd3hDQ1dR",
       "title": "DWP confirms three groups who won't receive £10 Christmas Bonus Payment - Liverpool Echo",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZEdoZXdRTUZHOWFpdUFzWjJZVFBBTEo1SkY2bzlnZUJlRVd0OXVvQmh2cHU3X2NVV0lwdHBUZ0hacEJqNnBsZE9sY1V2c1g0SmdQOEMzM2w1UWF0V0o4VW1LM0w5NFJzcjdNQVNGMzZpN0dnWXZhaE9DSlRYdm13OWxEbzVON3ZlMlpyRUNQd3hDQ1dR?oc=5",
@@ -621,6 +687,17 @@
       "ago": "11d ago"
     },
     {
+      "id": "CBMiqgFBVV95cUxNaFQ5WktPN2twR3d5ajUwRjF3bTc1VWRxeDBCajV3aEgtc3Y4SUhUSWI5NkMya0trMW9LVnR2UE5lbERGdDBfeUVMS1c1VE5XRWlMMUF0V0Z1R25tWTNMOEE2NFNueXdSWnNTWkZfLTFFcGpJRU9wVVZTRGNCcDFXTVdfdVFId2VOamVGWElWczdBalFqeFNneVRTZktUTWdfendGN2xoQkM4UQ",
+      "title": "Millions to get up to £1,485 in DWP payments before 2027 - check eligibility - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFQ5WktPN2twR3d5ajUwRjF3bTc1VWRxeDBCajV3aEgtc3Y4SUhUSWI5NkMya0trMW9LVnR2UE5lbERGdDBfeUVMS1c1VE5XRWlMMUF0V0Z1R25tWTNMOEE2NFNueXdSWnNTWkZfLTFFcGpJRU9wVVZTRGNCcDFXTVdfdVFId2VOamVGWElWczdBalFqeFNneVRTZktUTWdfendGN2xoQkM4UQ?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-11T08:00:00.000Z",
+      "summary": "Millions to get up to £1,485 in DWP payments before 2027 - check eligibility  Daily Express",
+      "category": "DWP",
+      "ago": "14d ago"
+    },
+    {
       "id": "https://www.disabilitynewsservice.com/?p=35250",
       "title": "Message from members of PIP review to ministers: remove barriers, not disabled people’s benefits",
       "link": "https://www.disabilitynewsservice.com/message-from-members-of-pip-review-to-ministers-remove-barriers-not-disabled-peoples-benefits/",
@@ -652,6 +729,17 @@
       "summary": "Healey Says UK Hasn’t Given Up on Cutting Soaring Benefits Bill  Bloomberg",
       "category": "Budget",
       "ago": "0d ago"
+    },
+    {
+      "id": "CBMijgFBVV95cUxQX0ZTb0R6Q2RyQWZHdnFPamFYb2JkSmhxenhnOXJSb2w4eUE1X2Q4ME03aldnZklLVnlhODByTFJTNmhzRnNMWk04bkNXcF9RdGJVLVNEMEcxRTlpU1BCSFY1YTJZMnNCY2ZJQUZIWTEzY1IyRHNrTnZ3QXZqcnlFclFWMDlta29WczJFZlBn0gGTAUFVX3lxTE5FbWZyUld3TEVtaWc0UEdCc05mTEVLdFdfenRMeG1fZ2NrNmQ3TWp4N2hVVzlwbHROY0pfZlRYME53anRkQ2p4SFkzVmpqcGlPM3l4Y2lXSUdOXzYwRV9xWlE0c0V3WElqdVdrMlgyM1hQUTFkVEZRTVFRdEwtbU1Qdm9NbzNPbGVoY09sMko1QVdDaw",
+      "title": "DWP confirms 4 groups of Brits won't get Christmas Bonus - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0ZTb0R6Q2RyQWZHdnFPamFYb2JkSmhxenhnOXJSb2w4eUE1X2Q4ME03aldnZklLVnlhODByTFJTNmhzRnNMWk04bkNXcF9RdGJVLVNEMEcxRTlpU1BCSFY1YTJZMnNCY2ZJQUZIWTEzY1IyRHNrTnZ3QXZqcnlFclFWMDlta29WczJFZlBn0gGTAUFVX3lxTE5FbWZyUld3TEVtaWc0UEdCc05mTEVLdFdfenRMeG1fZ2NrNmQ3TWp4N2hVVzlwbHROY0pfZlRYME53anRkQ2p4SFkzVmpqcGlPM3l4Y2lXSUdOXzYwRV9xWlE0c0V3WElqdVdrMlgyM1hQUTFkVEZRTVFRdEwtbU1Qdm9NbzNPbGVoY09sMko1QVdDaw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-10T08:00:00.000Z",
+      "summary": "DWP confirms 4 groups of Brits won't get Christmas Bonus  Daily Express",
+      "category": "DWP",
+      "ago": "15d ago"
     },
     {
       "id": "CBMilAFBVV95cUxPa2hxUzBxR1pSQVcwaW9zTWE2R1MzdzJMUktKaEJXcnNibUFjYktQemZ4TnVjejhCQ0FYWkduUFdyWEZoOElwdGlfb0xXZ1UySEZENWl5WFFSSEFtNUpTdVQwMEY3NUVlejg1RFpBRUNkSDh5VFBoTzY5aURyMTN2QmVvOGwwQ1dmNUM0aTJJSkUyVFZS0gGaAUFVX3lxTE9KYlVJMXdLYzE5TmNkNkNGMnNGS2dEd0JPR0xvbm1yRkttT1EzZm9LWTZFZ0tVQnBIMW9OMVlNZWVLdlpxQWM3b1NrTEdMYTh1MVRYMlMyMzJjYkxtTVhEVW91eS1wMFZ2LWVsMk1ldGdNTy1mZzlrQjFJNkhRVTMyR0ZwcktxMmdHbWphekdfN2JDbGI1NlB2ZWc",
@@ -1081,95 +1169,7 @@
       "summary": "DWP portals remain down after cyber attack  BusinessCloud",
       "category": "DWP",
       "ago": "11d ago"
-    },
-    {
-      "id": "CBMif0FVX3lxTE9MVlpsR0NXTVpjakNnMEk4TGtma0xnY2dYSnZYM1dxbzJVdnFWMnNvNHU2ejBxZFVWM203OXozbzFkODVVc3Y0UHRpMkRfOTlpQ0t2V3NvLTRNT3Ixc2t3ODVLY2N5Z3JrVnlRR3l0RmMtVDNlbEswakppQzItSlE",
-      "title": "New DWP payment update for people on State Pension or benefits following cyber attack - Yahoo Life UK",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MVlpsR0NXTVpjakNnMEk4TGtma0xnY2dYSnZYM1dxbzJVdnFWMnNvNHU2ejBxZFVWM203OXozbzFkODVVc3Y0UHRpMkRfOTlpQ0t2V3NvLTRNT3Ixc2t3ODVLY2N5Z3JrVnlRR3l0RmMtVDNlbEswakppQzItSlE?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "New DWP payment update for people on State Pension or benefits following cyber attack  Yahoo Life UK",
-      "category": "DWP",
-      "ago": "13d ago"
-    },
-    {
-      "id": "CBMihAFBVV95cUxOclhnZGpXdk91eXMyeGdlUW5QUDdfRnEyZ3lFNUJudVd4Uk1lUkViX3pIME1mSzQ2d1RyWUFlaUktd2FlM1hOMXM0cGRncjJxeDRfQ0pBZXRCZ0dZSjFHb2JOaGVSNFExYWNxRGx4WnZUSjd2Mk9COWVTVmpuYm9NR0FyakU",
-      "title": "What caused the DWP outage & when Universal Credit services could be back online - The Sun",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOclhnZGpXdk91eXMyeGdlUW5QUDdfRnEyZ3lFNUJudVd4Uk1lUkViX3pIME1mSzQ2d1RyWUFlaUktd2FlM1hOMXM0cGRncjJxeDRfQ0pBZXRCZ0dZSjFHb2JOaGVSNFExYWNxRGx4WnZUSjd2Mk9COWVTVmpuYm9NR0FyakU?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "What caused the DWP outage & when Universal Credit services could be back online  The Sun",
-      "category": "UC",
-      "ago": "15d ago"
-    },
-    {
-      "id": "CBMirAFBVV95cUxOSVlwT2ZlT3hxZHZRX1NVV182QTB6dEZBaUUtU0kyamo2WGM5SmpIVDJJbmdLYzZjYy1ULTFieHZSTG5CYm1oNmcwdDF5akN1cDdFcGNGQmVPb0pmNXVZWHpZT0p2b3B3aHl6elZ5MHFXNmlFaWFscnN3Nk50UlNPMmEtaDJfMmF4VTZKUlZHQXBaN0djYnVPV2NNaHc1Sktadlh2LWktZkE3b2lR",
-      "title": "UPDATE: Cyber attack on DWP was AI-enabled - UK PM Andy Burnham - London South East",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVlwT2ZlT3hxZHZRX1NVV182QTB6dEZBaUUtU0kyamo2WGM5SmpIVDJJbmdLYzZjYy1ULTFieHZSTG5CYm1oNmcwdDF5akN1cDdFcGNGQmVPb0pmNXVZWHpZT0p2b3B3aHl6elZ5MHFXNmlFaWFscnN3Nk50UlNPMmEtaDJfMmF4VTZKUlZHQXBaN0djYnVPV2NNaHc1Sktadlh2LWktZkE3b2lR?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "UPDATE: Cyber attack on DWP was AI-enabled - UK PM Andy Burnham  London South East",
-      "category": "DWP",
-      "ago": "16d ago"
-    },
-    {
-      "id": "CBMilgFBVV95cUxOb2Z5bUVRMHBEVFZNcWFVMVpDNml1YVItbmYxUXVyYk4tU093MkFZb1pkcVh1dlN4dWd5OXVpaWJpdVBYOWlVZWt3UUwtdjd2QnAzdU5TRTZpWDFDLUlyUGlnNmwyeVlQSkM4ZHlYcEJiR1d6NzNqdjkxbUM5ak53MDhjZXloYXV3T1BGN1VTVjBZLUdhS3c",
-      "title": "Is UC still down? DWP issues update following cyber attack - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2Z5bUVRMHBEVFZNcWFVMVpDNml1YVItbmYxUXVyYk4tU093MkFZb1pkcVh1dlN4dWd5OXVpaWJpdVBYOWlVZWt3UUwtdjd2QnAzdU5TRTZpWDFDLUlyUGlnNmwyeVlQSkM4ZHlYcEJiR1d6NzNqdjkxbUM5ak53MDhjZXloYXV3T1BGN1VTVjBZLUdhS3c?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "Is UC still down? DWP issues update following cyber attack  The Independent",
-      "category": "UC",
-      "ago": "16d ago"
-    },
-    {
-      "id": "CBMikwFBVV95cUxPOFJOVFhYZG9jZV9aeHItRkJxMFBDdUVQdmU3VHNOX1RYS2pXMGdWeWduVEFONUZ6YUphTFZkajhzdWhLM3BZRnMyTEE2bk1PenZOOEdwX3g2Nml1a3YzOVZteWM5dVVMN2xIdnROU29PTTdlMDREZ3FzQjAxVUpfMF9XVW42bV9BM0pDaWk3a09aQmPSAZgBQVVfeXFMTU1jcnRaZmFIN1RIT2l3YnA2X3V6LXlqS010UTZtY0dpZWJlN0FpdmZrTGhNams4aVloSDE5ZlJmc1Jka25kbXFlVjlfMkIwRVVkdHdvMW1HcU9PbTBCSkJfX01lbURuSWFETEFiWDhWcWNBR1NVSERsSXFDMUFZcHFLN3VZeVhLbF9jSFV3ZjVqeUFta2JKZGE",
-      "title": "'Urgent': DWP update issued by UK government as benefits offline - Manchester Evening News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFJOVFhYZG9jZV9aeHItRkJxMFBDdUVQdmU3VHNOX1RYS2pXMGdWeWduVEFONUZ6YUphTFZkajhzdWhLM3BZRnMyTEE2bk1PenZOOEdwX3g2Nml1a3YzOVZteWM5dVVMN2xIdnROU29PTTdlMDREZ3FzQjAxVUpfMF9XVW42bV9BM0pDaWk3a09aQmPSAZgBQVVfeXFMTU1jcnRaZmFIN1RIT2l3YnA2X3V6LXlqS010UTZtY0dpZWJlN0FpdmZrTGhNams4aVloSDE5ZlJmc1Jka25kbXFlVjlfMkIwRVVkdHdvMW1HcU9PbTBCSkJfX01lbURuSWFETEFiWDhWcWNBR1NVSERsSXFDMUFZcHFLN3VZeVhLbF9jSFV3ZjVqeUFta2JKZGE?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T08:00:00.000Z",
-      "summary": "'Urgent': DWP update issued by UK government as benefits offline  Manchester Evening News",
-      "category": "DWP",
-      "ago": "17d ago"
-    },
-    {
-      "id": "CBMiqAFBVV95cUxQeThSNXhfSUt1dnoyREppNnBWblI1bE5YVkdDRUhzTm1UMmg3QUVfZmdwd05zUGh0UjBpU3AtaFdKWG5ON3hkUkQ5VzVxVURsS3RWZE9NdzBMMVNmcldQbmloeENadll6R3ROa3hyMWpOMGlPS1RrVDAxSTR6T2NWMHVfa2hkWWx6MGhPVEpZSXdHbG05dHlRb29RM3YxQ05aT3ZZWHRKaHQ",
-      "title": "DWP confirms cyberattack behind pension and benefits outage - Computing UK",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeThSNXhfSUt1dnoyREppNnBWblI1bE5YVkdDRUhzTm1UMmg3QUVfZmdwd05zUGh0UjBpU3AtaFdKWG5ON3hkUkQ5VzVxVURsS3RWZE9NdzBMMVNmcldQbmloeENadll6R3ROa3hyMWpOMGlPS1RrVDAxSTR6T2NWMHVfa2hkWWx6MGhPVEpZSXdHbG05dHlRb29RM3YxQ05aT3ZZWHRKaHQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T07:45:20.000Z",
-      "summary": "DWP confirms cyberattack behind pension and benefits outage  Computing UK",
-      "category": "DWP",
-      "ago": "2d ago"
-    },
-    {
-      "id": "CBMinAFBVV95cUxOcWZRZTA0a19LMm9UaUlxeW9Yd3RpbGxpcVQxNndCRUQ0UmxtdGxjUDlBRHAzeUQweHpjSDI1amsycTJTOUlVNDBoUVQ0MVppSXkyUHAtaW5STDd2c05SX3FualZ3a2owY0JSZ3ZlZ0M2cHp2MjB6R0c4SXgwczkyM3QtVlVvOEpQekRvdFc0d0lDVXMzQkxFejlVQUQ",
-      "title": "DWP deploys 600 staff to operate helpline after cyber attack | ITV News - ITVX",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcWZRZTA0a19LMm9UaUlxeW9Yd3RpbGxpcVQxNndCRUQ0UmxtdGxjUDlBRHAzeUQweHpjSDI1amsycTJTOUlVNDBoUVQ0MVppSXkyUHAtaW5STDd2c05SX3FualZ3a2owY0JSZ3ZlZ0M2cHp2MjB6R0c4SXgwczkyM3QtVlVvOEpQekRvdFc0d0lDVXMzQkxFejlVQUQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T07:00:43.000Z",
-      "summary": "DWP deploys 600 staff to operate helpline after cyber attack | ITV News  ITVX",
-      "category": "DWP",
-      "ago": "2d ago"
-    },
-    {
-      "id": "CBMivwFBVV95cUxPTUVEcFJoakx0Rnk1UWJCUEZoT3FoSFNNRHBYUVlTMTBCRVpNYlFhdV9UcTZjV0xBUnJZU2FXMjlIRUhrM3ZyajkxcFc4cG85ZElqRm4xNlNTNVgxRjVCN1U4WUpxeGJIX1dGQ1J3d01SbGlNWWZxWExzZ3JtdVJLWmFfU3Nyc21ySW1yUTVFMUx5bXE2T0t0ekRsNEZCQ0V1dTBMUjFrQXIwTWFEWnYyZ2ZRZUV0T0pBSXRDdGFwUQ",
-      "title": "DWP still 'working to bring services back online' after cyber attack locked out millions - Sky News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUVEcFJoakx0Rnk1UWJCUEZoT3FoSFNNRHBYUVlTMTBCRVpNYlFhdV9UcTZjV0xBUnJZU2FXMjlIRUhrM3ZyajkxcFc4cG85ZElqRm4xNlNTNVgxRjVCN1U4WUpxeGJIX1dGQ1J3d01SbGlNWWZxWExzZ3JtdVJLWmFfU3Nyc21ySW1yUTVFMUx5bXE2T0t0ekRsNEZCQ0V1dTBMUjFrQXIwTWFEWnYyZ2ZRZUV0T0pBSXRDdGFwUQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-29T20:49:42.000Z",
-      "summary": "DWP still 'working to bring services back online' after cyber attack locked out millions  Sky News",
-      "category": "DWP",
-      "ago": "2d ago"
     }
   ],
-  "lastUpdated": "2026-12-24T14:42:34.598Z"
+  "lastUpdated": "2026-12-25T14:35:37.605Z"
 }
