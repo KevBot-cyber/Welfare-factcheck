@@ -1,13 +1,13 @@
 {
-  "totalIncidents": 7,
+  "totalIncidents": 8,
   "byTerm": {
-    "welfare bill": 3,
+    "welfare bill": 4,
     "benefits bill hits": 2,
     "scrounger": 1,
     "not disabled": 1
   },
   "byCategory": {
-    "Economic_Scapegoating_Bill": 5,
+    "Economic_Scapegoating_Bill": 6,
     "Classic_DWP_Slurs": 1,
     "Fake_Disability_Malingering": 1
   },
@@ -18,6 +18,14 @@
       "title": "Marc Goldfinger: I’m a Citizens Advice trustee – trust me, the welfare bill has to come down - Conservative Home",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGdYN3lfYklLZmlDNklHekxCS2FYNVRGZXpXV1A3X2hOUFNSdTNjeTlxSXE1ckxvR3MwS0ZlOERiZmJacGRObG9VcDZ5dG5lVVVLQmtxczJwb2R0SXg3TlQ5LVBPbUpNUWZOSVNHTEEyUjZfQUFvbEt1aHZuQzUxbGZlYmVMQUM4a0RXaVJ0ZE1kZE1kY2pld2IzUE56VTlGYVVuTzdfSXlFcFUxMHJIeDlpWldJRTZ5RE41eUdqWGJYQVNjRUU4?oc=5",
       "date": "2026-12-22T13:00:09.000Z",
+      "source": "Google News"
+    },
+    {
+      "term": "welfare bill",
+      "category": "Economic_Scapegoating_Bill",
+      "title": "Burnham at Rolls-Royce visit: 'We want to get the welfare bill down' - Sky News",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HcE9CeTJTbTVFbk1HekJEQUtab3ZHd25fLUdiRGRUT3ZTX1VKVEFqSzgtQTFGYldjZnZ3Z3c1eG9IY1lHYnQtQ242VDF3eFZFX3dN?oc=5",
+      "date": "2026-12-19T16:21:40.000Z",
       "source": "Google News"
     },
     {
@@ -70,6 +78,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "CBMitAFBVV95cUxNVjhWQkhYQ1A2blVmUGZzRHhiX3RQbHkzLUpsTFUwWmlnMkdaUWdQbG0ycmpPeXo5Tl9FSTRVUjhxNzhOVkRsTGFwN1dvSURxRXJaVS1lUVJ0U29ad05fXzZYeWpQMjdfT3VOelkxVnVLWXZ2YXU2dTdIcWRNaVVPYzBwaXFHZnduXzdoMWcyRDhkMnZFaFRmTFZtRWFMWEtLQXJjTDRSUmI5TjNtdEI3SkZmbUQ",
+      "title": "Britain’s disability benefits bill heads towards £43bn amid growing fiscal concerns - London Business News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjhWQkhYQ1A2blVmUGZzRHhiX3RQbHkzLUpsTFUwWmlnMkdaUWdQbG0ycmpPeXo5Tl9FSTRVUjhxNzhOVkRsTGFwN1dvSURxRXJaVS1lUVJ0U29ad05fXzZYeWpQMjdfT3VOelkxVnVLWXZ2YXU2dTdIcWRNaVVPYzBwaXFHZnduXzdoMWcyRDhkMnZFaFRmTFZtRWFMWEtLQXJjTDRSUmI5TjNtdEI3SkZmbUQ?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-27T13:58:30.000Z",
+      "summary": "Britain’s disability benefits bill heads towards £43bn amid growing fiscal concerns  London Business News",
+      "category": "Budget",
+      "ago": "0d ago"
+    },
+    {
+      "id": "CBMid0FVX3lxTE5VWURDSUVHdjNtaU1mUjhjUkF1QjJXaldJMElnR3l2TmhoNURCUzdibTlkUFozQ0x5bVA3MF9NNGNGZ0QtQkJfMW8wVkY4NENKRjZEUEY4ZmlyVEdUNnMyampDUEpVaHBRR0tEVTJGb0c1LUZBRk5r0gF8QVVfeXFMTV9EUVozYkJaTG1aRS1GbmhiUHBUNWlEZVdMV0RWTVZGOW9VNUU1YmtNVW9IOThmYzBnTGRvSnNVWmhOb0Q1VUJpTkRKX0NZZlRFQVdSV29JV3Z6ajFScEZpMlNwQWhiYnVWU3gxbUdOZHBRZFZiaGlIMGs1Yw",
+      "title": "Labour told 'time to get a grip' as 'new PIP claim made every 92 seconds' - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VWURDSUVHdjNtaU1mUjhjUkF1QjJXaldJMElnR3l2TmhoNURCUzdibTlkUFozQ0x5bVA3MF9NNGNGZ0QtQkJfMW8wVkY4NENKRjZEUEY4ZmlyVEdUNnMyampDUEpVaHBRR0tEVTJGb0c1LUZBRk5r0gF8QVVfeXFMTV9EUVozYkJaTG1aRS1GbmhiUHBUNWlEZVdMV0RWTVZGOW9VNUU1YmtNVW9IOThmYzBnTGRvSnNVWmhOb0Q1VUJpTkRKX0NZZlRFQVdSV29JV3Z6ajFScEZpMlNwQWhiYnVWU3gxbUdOZHBRZFZiaGlIMGs1Yw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-27T13:05:00.000Z",
+      "summary": "Labour told 'time to get a grip' as 'new PIP claim made every 92 seconds'  Daily Express",
+      "category": "PIP",
+      "ago": "0d ago"
+    },
+    {
+      "id": "CBMigwFBVV95cUxOOUJiNFhzZ3NFQktuS2huNFFNTVBpZm9VNXV4eElYY0FRWWptRmlnM3BvRDNLUm40VlBtRjBidS1rTDhoTjlnWFktYzRFZnpuQWpmOFE1SkI0MWt2bHY0b01FWWt2RUxJd2tqbWhPYUUzdjBLWndNM0hKRnl6WVpHRzZmUQ",
+      "title": "Fury as a new PIP claim is approved every 92 seconds in ‘wake-up call’ for ‘welfare-loving’ Labour - The Sun",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOUJiNFhzZ3NFQktuS2huNFFNTVBpZm9VNXV4eElYY0FRWWptRmlnM3BvRDNLUm40VlBtRjBidS1rTDhoTjlnWFktYzRFZnpuQWpmOFE1SkI0MWt2bHY0b01FWWt2RUxJd2tqbWhPYUUzdjBLWndNM0hKRnl6WVpHRzZmUQ?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-26T22:09:00.000Z",
+      "summary": "Fury as a new PIP claim is approved every 92 seconds in ‘wake-up call’ for ‘welfare-loving’ Labour  The Sun",
+      "category": "PIP",
+      "ago": "1d ago"
+    },
+    {
+      "id": "CBMilAFBVV95cUxQYlVXV3ZkMFFXWndueURySnZNOWlpTkJpYzJ5dEphaGZLMm94eHNjN29fMUJscHhPbTNzUEk0elBhLWs3QnZRczREdkxqNldEb0JjNjN5ZlJtek95SkFDSW12NlZYMDdjaXZHQjQyZDlibGdrclBaOWRBSW9oTEpzLWs4MjVoYmZEZWVhSkQyMDdGdUhQ0gGaAUFVX3lxTE9SVzVzN1VIT1BXN3FWZ1FGWHR1S0xfN25zaEhDR2FPOXNrYmJaeUlKaDRucUJkU2VNNDlLTnQ2UGRQS2U3aVFfdEtBYXZXNjZsWVVuUk04V0VQdjdraXZRU25qZUpMREI5cERZRDVTTmRvWG5MMUp0c0t6V0VWbU9ubGd0ZmdVWm5Iamd4SGo1UmlIUXpwejdUX0E",
+      "title": "Andy Burnham DWP cuts update with reforms set to be 'waved through' - Birmingham Live",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlVXV3ZkMFFXWndueURySnZNOWlpTkJpYzJ5dEphaGZLMm94eHNjN29fMUJscHhPbTNzUEk0elBhLWs3QnZRczREdkxqNldEb0JjNjN5ZlJtek95SkFDSW12NlZYMDdjaXZHQjQyZDlibGdrclBaOWRBSW9oTEpzLWs4MjVoYmZEZWVhSkQyMDdGdUhQ0gGaAUFVX3lxTE9SVzVzN1VIT1BXN3FWZ1FGWHR1S0xfN25zaEhDR2FPOXNrYmJaeUlKaDRucUJkU2VNNDlLTnQ2UGRQS2U3aVFfdEtBYXZXNjZsWVVuUk04V0VQdjdraXZRU25qZUpMREI5cERZRDVTTmRvWG5MMUp0c0t6V0VWbU9ubGd0ZmdVWm5Iamd4SGo1UmlIUXpwejdUX0E?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-26T15:36:00.000Z",
+      "summary": "Andy Burnham DWP cuts update with reforms set to be 'waved through'  Birmingham Live",
+      "category": "DWP",
+      "ago": "1d ago"
+    },
+    {
+      "id": "CBMinAFBVV95cUxPY1Q0XzBHS0dYTkJJcUxwRWdvdmdFUGRONTdSNlIzWHl5MEZUM2JNaWZnblFWeGFuWE94RnBkX2owYjVLMTdVNGZ2eDdNMGhwN0VNc0xsb2NSQjFOTTIzVWp4OGk3S2JTaVk5NXE1bl95SGxldWpPel8tcUo0ZVJHNlpMYlVBbDNmNXVXdFhXTG15amwtWml5WS1QRzXSAaIBQVVfeXFMUHppeXR2V01uMXBHUG44aG5UWW1TNC0xMnN3NmlaYWtIZjMyM19udEo2dGdYYXdpaTY1QklqZk9URVF6WGFZU3Y1ZEF5UE16STg1VXlfbVRxUEcxemNRVVFUV2M4dUVPTV93Z3BQbDlOX0tNYmtrLWNlZjIwNjY3V051cGoyS0FVWDdzRWJfZnNRTzdFQUljSzBVTU1nbDF4eU9B",
+      "title": "DWP issues full list of 178 conditions that qualify for up to £114 weekly payment - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY1Q0XzBHS0dYTkJJcUxwRWdvdmdFUGRONTdSNlIzWHl5MEZUM2JNaWZnblFWeGFuWE94RnBkX2owYjVLMTdVNGZ2eDdNMGhwN0VNc0xsb2NSQjFOTTIzVWp4OGk3S2JTaVk5NXE1bl95SGxldWpPel8tcUo0ZVJHNlpMYlVBbDNmNXVXdFhXTG15amwtWml5WS1QRzXSAaIBQVVfeXFMUHppeXR2V01uMXBHUG44aG5UWW1TNC0xMnN3NmlaYWtIZjMyM19udEo2dGdYYXdpaTY1QklqZk9URVF6WGFZU3Y1ZEF5UE16STg1VXlfbVRxUEcxemNRVVFUV2M4dUVPTV93Z3BQbDlOX0tNYmtrLWNlZjIwNjY3V051cGoyS0FVWDdzRWJfZnNRTzdFQUljSzBVTU1nbDF4eU9B?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-26T10:34:00.000Z",
+      "summary": "DWP issues full list of 178 conditions that qualify for up to £114 weekly payment  Daily Express",
+      "category": "DWP",
+      "ago": "1d ago"
+    },
     {
       "id": "CBMimgFBVV95cUxOR1pxemt0VTRkMVRwUTlNTWVXaEhJMExOWm1QeDlUaUJOUVFoazZWSmJfY2JpX2xZb0JUY1FvSGlFU2U1OTlpekxJbHV5M19zT1Y0LXBYWDFjTmNaVjA1WF96RFR3NS1kc1JaQ1NPMkU5bzhxaFRGQ1BmUWllelZNalVHNVc4dE1VZ21yck9WanNNeWxzRFc0THZB0gGfAUFVX3lxTFBFVlpxUjhpT3ZLcHJ4d0dPUFczRHo2c0FFUzBlN2ppTWpmZ3U3Sk05UF9XeDdlVTdoOGVjUFNHV3FodHc1akFUenFBeVIyekswZGEta2ZMbzRaMFE1b2N1MnFxd2FqT2xMUTlXd25KQ0JIOFZTN0VRckUzdFh1eC1WWGRQN1RRV09KOFUxclYwM3NwSHhRdEwtVjhPWk1tbw",
       "title": "DWP confirms Universal Credit boost for millions across UK - Wales Online",
@@ -223,6 +286,28 @@
       "summary": "UK households on PIP handed early £778 payment on Wednesday  Daily Express",
       "category": "PIP",
       "ago": "2d ago"
+    },
+    {
+      "id": "CBMijAFBVV95cUxOVjBueFQyV2JPdVlFZ1lEUEFHNTJoam5XOWRJYWFZYVBlQjlFYkFXRVdncmt2UFBjR25lLWR3S2JvUGVMRzJ3bE5wZHp0blByUmNWTG5TNG1zbjJ3MGJ2VGQwZUNFY0RnRG1QM3c1YlpPa3RDV25MUzZZVWJrSEdoRG1XSzRZMHVXVUpFR9IBkgFBVV95cUxPVVdtQ2hlVldBYmM1eDF2Q0pBSlZUT0k1M284bzl1N0xFemprTTZNeXh5a1NkU0VrRFlteUNVUUpKMV9vVjkwYkZXXzB6b2FfUDVDQ1h1SVRNaURXajE5NGlVQTBlQ19RQUt4ZXl1d1NDZUk3d0xMLVpSLW9XejdHU2hOZmprbU5QQ2ItUFJNMEoyQQ",
+      "title": "DWP sending £100 letters to UK households in December - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVjBueFQyV2JPdVlFZ1lEUEFHNTJoam5XOWRJYWFZYVBlQjlFYkFXRVdncmt2UFBjR25lLWR3S2JvUGVMRzJ3bE5wZHp0blByUmNWTG5TNG1zbjJ3MGJ2VGQwZUNFY0RnRG1QM3c1YlpPa3RDV25MUzZZVWJrSEdoRG1XSzRZMHVXVUpFR9IBkgFBVV95cUxPVVdtQ2hlVldBYmM1eDF2Q0pBSlZUT0k1M284bzl1N0xFemprTTZNeXh5a1NkU0VrRFlteUNVUUpKMV9vVjkwYkZXXzB6b2FfUDVDQ1h1SVRNaURXajE5NGlVQTBlQ19RQUt4ZXl1d1NDZUk3d0xMLVpSLW9XejdHU2hOZmprbU5QQ2ItUFJNMEoyQQ?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-20T09:59:00.000Z",
+      "summary": "DWP sending £100 letters to UK households in December  Daily Express",
+      "category": "DWP",
+      "ago": "7d ago"
+    },
+    {
+      "id": "CBMiU0FVX3lxTE5HcE9CeTJTbTVFbk1HekJEQUtab3ZHd25fLUdiRGRUT3ZTX1VKVEFqSzgtQTFGYldjZnZ3Z3c1eG9IY1lHYnQtQ242VDF3eFZFX3dN",
+      "title": "Burnham at Rolls-Royce visit: 'We want to get the welfare bill down' - Sky News",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HcE9CeTJTbTVFbk1HekJEQUtab3ZHd25fLUdiRGRUT3ZTX1VKVEFqSzgtQTFGYldjZnZ3Z3c1eG9IY1lHYnQtQ242VDF3eFZFX3dN?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-19T16:21:40.000Z",
+      "summary": "Burnham at Rolls-Royce visit: 'We want to get the welfare bill down'  Sky News",
+      "category": "Budget",
+      "ago": "8d ago"
     },
     {
       "id": "CBMipAFBVV95cUxOU2EzZFBhNHV2cTZfUDNidVBQWC1UQmpwbGpVYWotT2J0Mnkta0pDTU9sWkVjSmhHdHlzUG80dVlzYXhqdHBtNG1fanlZWE5YSEN4eXFEOFN0TV9FTU5yMXR0R3Q0cG9STVdtYThYTmdZNGFPc2FsQmxjUkx2NThTR09pUDlEWUpXZ2RtYlNIVTdaR3VYaFFicXdSSG9XdzhwNnFWMw",
@@ -454,6 +539,17 @@
       "summary": "Labour’s sickness benefits bill ‘out of control’ as record 4.2m claim PIP  Daily Express",
       "category": "PIP",
       "ago": "11d ago"
+    },
+    {
+      "id": "CBMinAFBVV95cUxQNDVSR3ZieEJWS29GdHhnWThKNXJWNktSY3VSeU1EaDZNN1k2c0xrTzJVYlB6MDl3Q2ZvU2VRSHUxZ0FkQUJKRTZ4c09WMjZZaEpLeXNmWXZQV1lOMERpSVJHNWdwWXVQLUczRlBVSkRIOUoxNGxZQnd3dENSeGJEZjBZOTNFaXk2Tm5IVTF4eVBXM0F4azZNNHZVbznSAaIBQVVfeXFMTWpOM2RkellPYzVxb2tOb3p0VUN0ZDd5aUhQdWFoeERmcERWcHc4NHpUclYxcVo3Q295eXdQUG1YbUpJRW94bEkwX3Y1V0dfWS1vNTlDNzFmLW1YTG1JUGVOclBzalVjd21TYW1fb25iNXUwUUhXT0xXSXRfaXppbERKSkItUjNhck5vM0hKanl1VGtySTJjVkdXVm0wenFRcDln",
+      "title": "Andy Burnham to 'scrap PIP assessments' for specific conditions - Birmingham Live",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNDVSR3ZieEJWS29GdHhnWThKNXJWNktSY3VSeU1EaDZNN1k2c0xrTzJVYlB6MDl3Q2ZvU2VRSHUxZ0FkQUJKRTZ4c09WMjZZaEpLeXNmWXZQV1lOMERpSVJHNWdwWXVQLUczRlBVSkRIOUoxNGxZQnd3dENSeGJEZjBZOTNFaXk2Tm5IVTF4eVBXM0F4azZNNHZVbznSAaIBQVVfeXFMTWpOM2RkellPYzVxb2tOb3p0VUN0ZDd5aUhQdWFoeERmcERWcHc4NHpUclYxcVo3Q295eXdQUG1YbUpJRW94bEkwX3Y1V0dfWS1vNTlDNzFmLW1YTG1JUGVOclBzalVjd21TYW1fb25iNXUwUUhXT0xXSXRfaXppbERKSkItUjNhck5vM0hKanl1VGtySTJjVkdXVm0wenFRcDln?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-15T08:00:00.000Z",
+      "summary": "Andy Burnham to 'scrap PIP assessments' for specific conditions  Birmingham Live",
+      "category": "PIP",
+      "ago": "12d ago"
     },
     {
       "id": "CBMioAFBVV95cUxPdzVRcHZRd3NLeVdCSjU4RFFMRTc2WHp3RlBkdzV1emQ4Y0NPSTZDU1d1RjJvTkxsa0IxZW9tY19jamNtOUR3bjNNZFluYlNFY1VOS3ZJV3B6dG1pTGdmbnY3aW10RXQ1dlJTQkE4NXNCVk1zREptYTd6X3p5VnFCbTM1dzlWblBQUXZIR0MzQV9aXzZvMm1lbm13bjVlZDUt",
@@ -1081,95 +1177,7 @@
       "summary": "Have my details been stolen in the DWP cyber attack?  This is Money",
       "category": "DWP",
       "ago": "0d ago"
-    },
-    {
-      "id": "CBMilAFBVV95cUxOWnc1bi1sS1Vjd1owQU5KdTBsNUhrdHBFQUhHQXA2T21yNlk5VUppN3pUdkVROUNIUDdmazRQNjdNaHp6aDJ6aVVRc01PbXN3QzNVTVpXaXdqdmYyVlNNU1RmZzhEVjlVVnhod0wzMGtzYnZmdDFhd1JVdnUxeXBIVnRONnVPaWZITWV2c0FPd01mWkNn",
-      "title": "Legal aid: Temporary arrangements for DWP benefit checks - GOV.UK",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWnc1bi1sS1Vjd1owQU5KdTBsNUhrdHBFQUhHQXA2T21yNlk5VUppN3pUdkVROUNIUDdmazRQNjdNaHp6aDJ6aVVRc01PbXN3QzNVTVpXaXdqdmYyVlNNU1RmZzhEVjlVVnhod0wzMGtzYnZmdDFhd1JVdnUxeXBIVnRONnVPaWZITWV2c0FPd01mWkNn?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-01T09:38:08.000Z",
-      "summary": "Legal aid: Temporary arrangements for DWP benefit checks  GOV.UK",
-      "category": "DWP",
-      "ago": "1d ago"
-    },
-    {
-      "id": "CBMipAFBVV95cUxNYlA0R05QNk5DRnY4X0RTeHQzbkVxT2w3QkhwaVBPcnp1Z0FTbjFPN3VaQUZWOTYwNEVmaEo2SThGeGt4TFJLS2ZMUnJILVVSbTFvTEdLakNsYm9vaDZ2V3Nzdl9mVFB6ZGJxRjFqMDc3WWR3V0dqVVEzX2x4RUVwekZsX2ozN1pyTUZLT3c1TUZsWVNkYkE3bzN5LV9ucHpJQzNjbw",
-      "title": "DWP confirms what claimants affected by cyber attack should do - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYlA0R05QNk5DRnY4X0RTeHQzbkVxT2w3QkhwaVBPcnp1Z0FTbjFPN3VaQUZWOTYwNEVmaEo2SThGeGt4TFJLS2ZMUnJILVVSbTFvTEdLakNsYm9vaDZ2V3Nzdl9mVFB6ZGJxRjFqMDc3WWR3V0dqVVEzX2x4RUVwekZsX2ozN1pyTUZLT3c1TUZsWVNkYkE3bzN5LV9ucHpJQzNjbw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-01T08:00:00.000Z",
-      "summary": "DWP confirms what claimants affected by cyber attack should do  The Independent",
-      "category": "DWP",
-      "ago": "11d ago"
-    },
-    {
-      "id": "CBMiqgFBVV95cUxPa1BBNmFSWnFnd2JtcUxpaTd6ODEtT1lMQ2J1dUFQbTkwbFR5ZVhqa0t2b3Z4a1k0MUdMYUVfRWpid09JUzlUS1dHUFFYd2xodWJ3TTRxYTc1M3d1MUhvSkJyNFlnelBaVEs3V1F5VXFsQjFBaXhvLWdrTld4WmZmMlJKMG0yV3kzSVlYRWd2X2IxZGdYNWkzLTZzSWNqOGVYSnQwVi1sYmZEUQ",
-      "title": "No date for when DWP will be back online, government admits - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa1BBNmFSWnFnd2JtcUxpaTd6ODEtT1lMQ2J1dUFQbTkwbFR5ZVhqa0t2b3Z4a1k0MUdMYUVfRWpid09JUzlUS1dHUFFYd2xodWJ3TTRxYTc1M3d1MUhvSkJyNFlnelBaVEs3V1F5VXFsQjFBaXhvLWdrTld4WmZmMlJKMG0yV3kzSVlYRWd2X2IxZGdYNWkzLTZzSWNqOGVYSnQwVi1sYmZEUQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-01T08:00:00.000Z",
-      "summary": "No date for when DWP will be back online, government admits  The Independent",
-      "category": "DWP",
-      "ago": "14d ago"
-    },
-    {
-      "id": "CBMifEFVX3lxTE9oMnBjT1JRcEU1VHZHc0QzTDY3clF3c1d3N2NVaG1OUktYNnFsakt3MXNfNDVxU3YwMy1tdnZrY1ZsazlucWc3ODRlTnZJSlU3RG50ZFNhR1U1RDNhWDlIWkFOSlJDT1NxTVByR1FUVzgyT2xVREpEMHNCZVM",
-      "title": "What we know about when DWP will be back online as Universal Credit remains down - The Sun",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oMnBjT1JRcEU1VHZHc0QzTDY3clF3c1d3N2NVaG1OUktYNnFsakt3MXNfNDVxU3YwMy1tdnZrY1ZsazlucWc3ODRlTnZJSlU3RG50ZFNhR1U1RDNhWDlIWkFOSlJDT1NxTVByR1FUVzgyT2xVREpEMHNCZVM?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-01T08:00:00.000Z",
-      "summary": "What we know about when DWP will be back online as Universal Credit remains down  The Sun",
-      "category": "UC",
-      "ago": "16d ago"
-    },
-    {
-      "id": "CBMivwFBVV95cUxQUlBsLS1wVG5yWllVaFl3NkhrN3RBMWJENS1jV1FyLXZudVc2Yl84QmtITi1IckpiRnB1N01idVh2S2ZDMnN5NlBfQzNzdzJBbklodGNBbktxZUUxdjBUTWRaOTc1ZmJOQzVOWkxDbkxiaG1NNVIyZjdUWEdYVU96S1ZSZEdnR2VYNVpOUFZ6YXVzQm9BeFRTWGdLbV9lNGpqS0lFQkFMRnl4S2p3b3VkZ0ltalhZb1NWRU1KdWdHSQ",
-      "title": "Government warns UK may face more disruption as it confirms AI attack on DWP - Computer Weekly",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlBsLS1wVG5yWllVaFl3NkhrN3RBMWJENS1jV1FyLXZudVc2Yl84QmtITi1IckpiRnB1N01idVh2S2ZDMnN5NlBfQzNzdzJBbklodGNBbktxZUUxdjBUTWRaOTc1ZmJOQzVOWkxDbkxiaG1NNVIyZjdUWEdYVU96S1ZSZEdnR2VYNVpOUFZ6YXVzQm9BeFRTWGdLbV9lNGpqS0lFQkFMRnl4S2p3b3VkZ0ltalhZb1NWRU1KdWdHSQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T23:57:21.000Z",
-      "summary": "Government warns UK may face more disruption as it confirms AI attack on DWP  Computer Weekly",
-      "category": "DWP",
-      "ago": "1d ago"
-    },
-    {
-      "id": "CBMioAFBVV95cUxNa3BDMHFPRXAzUFBGZDNiVDh0OG4wcF9xa0cza0ZJWHZtZnh2ZXVFTU03ZU5CZzFBbzRQWEhWQ1NpV2NXakU1b3ZTNkVqcTRJUGZuWE1hUkNJQzdyWUQ1a2J2V0VRUHUwTUxXc252REVlZDFIN2Z6cThhelVTamU5dnQxZzRtVHVYZHN6R3lCR25fY1VJeHQ1c2d3NlZBdGot",
-      "title": "Benefits recipients warned about fraud risk amid DWP hack - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa3BDMHFPRXAzUFBGZDNiVDh0OG4wcF9xa0cza0ZJWHZtZnh2ZXVFTU03ZU5CZzFBbzRQWEhWQ1NpV2NXakU1b3ZTNkVqcTRJUGZuWE1hUkNJQzdyWUQ1a2J2V0VRUHUwTUxXc252REVlZDFIN2Z6cThhelVTamU5dnQxZzRtVHVYZHN6R3lCR25fY1VJeHQ1c2d3NlZBdGot?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T19:48:00.000Z",
-      "summary": "Benefits recipients warned about fraud risk amid DWP hack  The Guardian",
-      "category": "DWP",
-      "ago": "1d ago"
-    },
-    {
-      "id": "CBMiW0FVX3lxTE44eTlSRk9oMVdlc2hSdDloVmZLajhYS3NIZURlNVdWb3Y5QWQtM0ZJNjBieWlzMUhZYjRQY0NnZUZuLUx6a1hZWXhUVWE1VlNlY0lEYy1obnBnSjg",
-      "title": "DWP cyber attack likely carried out using AI, says Burnham - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44eTlSRk9oMVdlc2hSdDloVmZLajhYS3NIZURlNVdWb3Y5QWQtM0ZJNjBieWlzMUhZYjRQY0NnZUZuLUx6a1hZWXhUVWE1VlNlY0lEYy1obnBnSjg?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T18:23:03.000Z",
-      "summary": "DWP cyber attack likely carried out using AI, says Burnham  BBC",
-      "category": "DWP",
-      "ago": "4d ago"
-    },
-    {
-      "id": "CBMibEFVX3lxTE9Fei04YkZvOW96UGZEYVNhRXFKWkJxN2l0WE9YaFlISENkN252N3lTeVlqNXduWk5oTnBpUjQzSl8xaGhIaWxkcVNMOG5XazVnd1dQVnlCbFhQVW1NN01QRnZxZHdTZGlpYm8teQ",
-      "title": "DWP cyber-attack impact on RTEC - Community Pharmacy England",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Fei04YkZvOW96UGZEYVNhRXFKWkJxN2l0WE9YaFlISENkN252N3lTeVlqNXduWk5oTnBpUjQzSl8xaGhIaWxkcVNMOG5XazVnd1dQVnlCbFhQVW1NN01QRnZxZHdTZGlpYm8teQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-11-30T17:37:51.000Z",
-      "summary": "DWP cyber-attack impact on RTEC  Community Pharmacy England",
-      "category": "DWP",
-      "ago": "4d ago"
     }
   ],
-  "lastUpdated": "2026-12-26T14:00:06.720Z"
+  "lastUpdated": "2026-12-27T14:18:34.952Z"
 }
