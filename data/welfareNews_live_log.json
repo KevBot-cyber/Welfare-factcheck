@@ -1,17 +1,26 @@
 {
-  "totalIncidents": 8,
+  "totalIncidents": 9,
   "byTerm": {
+    "benefit cheat": 1,
     "welfare bill": 4,
     "benefits bill hits": 2,
     "scrounger": 1,
     "not disabled": 1
   },
   "byCategory": {
+    "Classic_DWP_Slurs": 2,
     "Economic_Scapegoating_Bill": 6,
-    "Classic_DWP_Slurs": 1,
     "Fake_Disability_Malingering": 1
   },
   "incidents": [
+    {
+      "term": "benefit cheat",
+      "category": "Classic_DWP_Slurs",
+      "title": "The DWP benefit cheats caught in 2026 including fraudster who lied about having cancer - Manchester Evening News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR1Zydl9wY19EVXJGcGVzdWxlZkFBZU10OGIyYU5RZmtkclBULUpHN0FkU2cxMDBkVXpDVzZLdjVxR1NGc0JDekY1WmZqWkdCQjhTa1FfaVM2aUx0WmxwcGdfYWtIT3FjdW5rVzdKYjJkWkxpbUx1enJDeXk1SjRnckt1QjUwWlNqLVZEdUZnc0UwdUlxV2FB0gGcAUFVX3lxTE9vUHRDR2FET2RrcHFIa2RHTE91WjRJeFhWQzhsWGw5blN0dm9GQ3ZyanY2cV9qR3dQNDNhaXdGTkQxQlQyYWliVkFfVXB1SXZYTG9aTjNZLW5qUnNXSG9pdjVCeEtGLUxDM1k1YmE4LXJvUEZON1l5WHdsWkVhWEhlXzMzOWF0bjZYNUQ2MkNkaHA5ZnhyTUxIdUhHcw?oc=5",
+      "date": "2026-12-27T17:54:00.000Z",
+      "source": "Google News"
+    },
     {
       "term": "welfare bill",
       "category": "Economic_Scapegoating_Bill",
@@ -79,6 +88,28 @@
   ],
   "articles": [
     {
+      "id": "CBMirgFBVV95cUxPMGdreWlUSWlqdjhCTTRYLWRvQW1PSXM4UXdrUmwtLU54Z1NndjljT3JpZXRzdkVfZzNNV3J1cmZTb1VfX3NiaElSOUNKeVJxT1pFN3pTNnBLYjRFSzB6WTJ6YkQ2VEs3V0NRbmNXSHRqaXlzNnhKNUtRbFpFa3hxZmJRbEZyOUhpdFdkYUExeTVGRFk5eHhReE1lbFdYM19sa3RUU0hxQzE0Z2EyWXc",
+      "title": "More than 1m pensioners missing out on DWP payment worth £5,959 - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGdreWlUSWlqdjhCTTRYLWRvQW1PSXM4UXdrUmwtLU54Z1NndjljT3JpZXRzdkVfZzNNV3J1cmZTb1VfX3NiaElSOUNKeVJxT1pFN3pTNnBLYjRFSzB6WTJ6YkQ2VEs3V0NRbmNXSHRqaXlzNnhKNUtRbFpFa3hxZmJRbEZyOUhpdFdkYUExeTVGRFk5eHhReE1lbFdYM19sa3RUU0hxQzE0Z2EyWXc?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-28T15:58:00.000Z",
+      "summary": "More than 1m pensioners missing out on DWP payment worth £5,959  The Independent",
+      "category": "DWP",
+      "ago": "0d ago"
+    },
+    {
+      "id": "CBMilwFBVV95cUxPR1Zydl9wY19EVXJGcGVzdWxlZkFBZU10OGIyYU5RZmtkclBULUpHN0FkU2cxMDBkVXpDVzZLdjVxR1NGc0JDekY1WmZqWkdCQjhTa1FfaVM2aUx0WmxwcGdfYWtIT3FjdW5rVzdKYjJkWkxpbUx1enJDeXk1SjRnckt1QjUwWlNqLVZEdUZnc0UwdUlxV2FB0gGcAUFVX3lxTE9vUHRDR2FET2RrcHFIa2RHTE91WjRJeFhWQzhsWGw5blN0dm9GQ3ZyanY2cV9qR3dQNDNhaXdGTkQxQlQyYWliVkFfVXB1SXZYTG9aTjNZLW5qUnNXSG9pdjVCeEtGLUxDM1k1YmE4LXJvUEZON1l5WHdsWkVhWEhlXzMzOWF0bjZYNUQ2MkNkaHA5ZnhyTUxIdUhHcw",
+      "title": "The DWP benefit cheats caught in 2026 including fraudster who lied about having cancer - Manchester Evening News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR1Zydl9wY19EVXJGcGVzdWxlZkFBZU10OGIyYU5RZmtkclBULUpHN0FkU2cxMDBkVXpDVzZLdjVxR1NGc0JDekY1WmZqWkdCQjhTa1FfaVM2aUx0WmxwcGdfYWtIT3FjdW5rVzdKYjJkWkxpbUx1enJDeXk1SjRnckt1QjUwWlNqLVZEdUZnc0UwdUlxV2FB0gGcAUFVX3lxTE9vUHRDR2FET2RrcHFIa2RHTE91WjRJeFhWQzhsWGw5blN0dm9GQ3ZyanY2cV9qR3dQNDNhaXdGTkQxQlQyYWliVkFfVXB1SXZYTG9aTjNZLW5qUnNXSG9pdjVCeEtGLUxDM1k1YmE4LXJvUEZON1l5WHdsWkVhWEhlXzMzOWF0bjZYNUQ2MkNkaHA5ZnhyTUxIdUhHcw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-27T17:54:00.000Z",
+      "summary": "The DWP benefit cheats caught in 2026 including fraudster who lied about having cancer  Manchester Evening News",
+      "category": "DWP",
+      "ago": "1d ago"
+    },
+    {
       "id": "CBMitAFBVV95cUxNVjhWQkhYQ1A2blVmUGZzRHhiX3RQbHkzLUpsTFUwWmlnMkdaUWdQbG0ycmpPeXo5Tl9FSTRVUjhxNzhOVkRsTGFwN1dvSURxRXJaVS1lUVJ0U29ad05fXzZYeWpQMjdfT3VOelkxVnVLWXZ2YXU2dTdIcWRNaVVPYzBwaXFHZnduXzdoMWcyRDhkMnZFaFRmTFZtRWFMWEtLQXJjTDRSUmI5TjNtdEI3SkZmbUQ",
       "title": "Britain’s disability benefits bill heads towards £43bn amid growing fiscal concerns - London Business News",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjhWQkhYQ1A2blVmUGZzRHhiX3RQbHkzLUpsTFUwWmlnMkdaUWdQbG0ycmpPeXo5Tl9FSTRVUjhxNzhOVkRsTGFwN1dvSURxRXJaVS1lUVJ0U29ad05fXzZYeWpQMjdfT3VOelkxVnVLWXZ2YXU2dTdIcWRNaVVPYzBwaXFHZnduXzdoMWcyRDhkMnZFaFRmTFZtRWFMWEtLQXJjTDRSUmI5TjNtdEI3SkZmbUQ?oc=5",
@@ -88,6 +119,17 @@
       "summary": "Britain’s disability benefits bill heads towards £43bn amid growing fiscal concerns  London Business News",
       "category": "Budget",
       "ago": "0d ago"
+    },
+    {
+      "id": "CBMiU0FVX3lxTE5Hdy1jQzQwOTVSdUhCMFozdWlLSU5rV2dUVVJ3djlBQjFhYXF4VUNla2VkY1ZXZ3FYU3ZsRmxRbENrU0RUNGVtZ3diTHBpcWNPaG1J",
+      "title": "Britain’s disability benefits bill heads towards £43bn amid growing fiscal concerns - London Business News",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Hdy1jQzQwOTVSdUhCMFozdWlLSU5rV2dUVVJ3djlBQjFhYXF4VUNla2VkY1ZXZ3FYU3ZsRmxRbENrU0RUNGVtZ3diTHBpcWNPaG1J?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-27T13:58:30.000Z",
+      "summary": "Britain’s disability benefits bill heads towards £43bn amid growing fiscal concerns  London Business News",
+      "category": "Budget",
+      "ago": "1d ago"
     },
     {
       "id": "CBMid0FVX3lxTE5VWURDSUVHdjNtaU1mUjhjUkF1QjJXaldJMElnR3l2TmhoNURCUzdibTlkUFozQ0x5bVA3MF9NNGNGZ0QtQkJfMW8wVkY4NENKRjZEUEY4ZmlyVEdUNnMyampDUEpVaHBRR0tEVTJGb0c1LUZBRk5r0gF8QVVfeXFMTV9EUVozYkJaTG1aRS1GbmhiUHBUNWlEZVdMV0RWTVZGOW9VNUU1YmtNVW9IOThmYzBnTGRvSnNVWmhOb0Q1VUJpTkRKX0NZZlRFQVdSV29JV3Z6ajFScEZpMlNwQWhiYnVWU3gxbUdOZHBRZFZiaGlIMGs1Yw",
@@ -101,6 +143,17 @@
       "ago": "0d ago"
     },
     {
+      "id": "CBMiuAFBVV95cUxNMTdYRXFwWDRfYUM4Y0ZtazJ3TVRIM0F4V0VLSkEwUVNrdHZIYWw3RFU2UEg3NElicmhqV2F4UnFJZTBUQkMzV1RlWFFVbzFDSmNSWEtlbzBBMWlJcjZ3QncydlI1TnFGZWFnN3BRbVQwcHB4aFdfeWFnQnZSQ3FqNm5vNzRwb2loUmNxZzdEaWV6cUNKb0ZOMTZEWHJ3WjZSa3hkcVNjUVZPOU5WZC12a3pZQUtDU1ZM",
+      "title": "New 2027 rates for Universal Credit, state pension and PIP shared by DWP - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTdYRXFwWDRfYUM4Y0ZtazJ3TVRIM0F4V0VLSkEwUVNrdHZIYWw3RFU2UEg3NElicmhqV2F4UnFJZTBUQkMzV1RlWFFVbzFDSmNSWEtlbzBBMWlJcjZ3QncydlI1TnFGZWFnN3BRbVQwcHB4aFdfeWFnQnZSQ3FqNm5vNzRwb2loUmNxZzdEaWV6cUNKb0ZOMTZEWHJ3WjZSa3hkcVNjUVZPOU5WZC12a3pZQUtDU1ZM?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-27T07:19:00.000Z",
+      "summary": "New 2027 rates for Universal Credit, state pension and PIP shared by DWP  The Independent",
+      "category": "PIP",
+      "ago": "1d ago"
+    },
+    {
       "id": "CBMigwFBVV95cUxOOUJiNFhzZ3NFQktuS2huNFFNTVBpZm9VNXV4eElYY0FRWWptRmlnM3BvRDNLUm40VlBtRjBidS1rTDhoTjlnWFktYzRFZnpuQWpmOFE1SkI0MWt2bHY0b01FWWt2RUxJd2tqbWhPYUUzdjBLWndNM0hKRnl6WVpHRzZmUQ",
       "title": "Fury as a new PIP claim is approved every 92 seconds in ‘wake-up call’ for ‘welfare-loving’ Labour - The Sun",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOUJiNFhzZ3NFQktuS2huNFFNTVBpZm9VNXV4eElYY0FRWWptRmlnM3BvRDNLUm40VlBtRjBidS1rTDhoTjlnWFktYzRFZnpuQWpmOFE1SkI0MWt2bHY0b01FWWt2RUxJd2tqbWhPYUUzdjBLWndNM0hKRnl6WVpHRzZmUQ?oc=5",
@@ -110,6 +163,17 @@
       "summary": "Fury as a new PIP claim is approved every 92 seconds in ‘wake-up call’ for ‘welfare-loving’ Labour  The Sun",
       "category": "PIP",
       "ago": "1d ago"
+    },
+    {
+      "id": "CBMihAFBVV95cUxPektyeDcwYS1SMFhFcW91VThBamtwTlhhb1RiaHZUajZia2lNQzNNLTVoNUJxQlhYT2h2MlJpekhyazZ3UDcyLXVJUU9zZWlzUXd0SXdteF9xbjZfY0xkQU9nY3FfWlctaFhkZEdocEJfdl93N3labmtkWmVMUGhwdG9KcFA",
+      "title": "Fury as a new PIP claim is approved every 92 seconds in ‘wake-up call’ for ‘welfare-loving’ Labour - The Sun",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPektyeDcwYS1SMFhFcW91VThBamtwTlhhb1RiaHZUajZia2lNQzNNLTVoNUJxQlhYT2h2MlJpekhyazZ3UDcyLXVJUU9zZWlzUXd0SXdteF9xbjZfY0xkQU9nY3FfWlctaFhkZEdocEJfdl93N3labmtkWmVMUGhwdG9KcFA?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-26T22:09:00.000Z",
+      "summary": "Fury as a new PIP claim is approved every 92 seconds in ‘wake-up call’ for ‘welfare-loving’ Labour  The Sun",
+      "category": "PIP",
+      "ago": "2d ago"
     },
     {
       "id": "CBMilAFBVV95cUxQYlVXV3ZkMFFXWndueURySnZNOWlpTkJpYzJ5dEphaGZLMm94eHNjN29fMUJscHhPbTNzUEk0elBhLWs3QnZRczREdkxqNldEb0JjNjN5ZlJtek95SkFDSW12NlZYMDdjaXZHQjQyZDlibGdrclBaOWRBSW9oTEpzLWs4MjVoYmZEZWVhSkQyMDdGdUhQ0gGaAUFVX3lxTE9SVzVzN1VIT1BXN3FWZ1FGWHR1S0xfN25zaEhDR2FPOXNrYmJaeUlKaDRucUJkU2VNNDlLTnQ2UGRQS2U3aVFfdEtBYXZXNjZsWVVuUk04V0VQdjdraXZRU25qZUpMREI5cERZRDVTTmRvWG5MMUp0c0t6V0VWbU9ubGd0ZmdVWm5Iamd4SGo1UmlIUXpwejdUX0E",
@@ -882,6 +946,17 @@
       "ago": "16d ago"
     },
     {
+      "id": "CBMigAFBVV95cUxNTFlHNWgtcXpXWndSdFNHdHoyYlF1ang3clI2UFV0SWVXdFoyX0ZoM2E3SVdYdTVuZ1BjandHU3FtdFNKTGNjRzc4a2thSWlnczVQUzNyOGJ1dUNNQkw1QWZsZDJoOEVrMl9NZzRQaW40bDc1a0RXNDE3S24yWUVrSw",
+      "title": "The DWP £10 Christmas bonus is a farcical waste of taxpayer money - The i Paper",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFlHNWgtcXpXWndSdFNHdHoyYlF1ang3clI2UFV0SWVXdFoyX0ZoM2E3SVdYdTVuZ1BjandHU3FtdFNKTGNjRzc4a2thSWlnczVQUzNyOGJ1dUNNQkw1QWZsZDJoOEVrMl9NZzRQaW40bDc1a0RXNDE3S24yWUVrSw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-10T08:00:00.000Z",
+      "summary": "The DWP £10 Christmas bonus is a farcical waste of taxpayer money  The i Paper",
+      "category": "DWP",
+      "ago": "18d ago"
+    },
+    {
       "id": "CBMilAFBVV95cUxPa2hxUzBxR1pSQVcwaW9zTWE2R1MzdzJMUktKaEJXcnNibUFjYktQemZ4TnVjejhCQ0FYWkduUFdyWEZoOElwdGlfb0xXZ1UySEZENWl5WFFSSEFtNUpTdVQwMEY3NUVlejg1RFpBRUNkSDh5VFBoTzY5aURyMTN2QmVvOGwwQ1dmNUM0aTJJSkUyVFZS0gGaAUFVX3lxTE9KYlVJMXdLYzE5TmNkNkNGMnNGS2dEd0JPR0xvbm1yRkttT1EzZm9LWTZFZ0tVQnBIMW9OMVlNZWVLdlpxQWM3b1NrTEdMYTh1MVRYMlMyMzJjYkxtTVhEVW91eS1wMFZ2LWVsMk1ldGdNTy1mZzlrQjFJNkhRVTMyR0ZwcktxMmdHbWphekdfN2JDbGI1NlB2ZWc",
       "title": "DWP and Capgemini partner to boost digital inclusion - Consultancy.uk",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2hxUzBxR1pSQVcwaW9zTWE2R1MzdzJMUktKaEJXcnNibUFjYktQemZ4TnVjejhCQ0FYWkduUFdyWEZoOElwdGlfb0xXZ1UySEZENWl5WFFSSEFtNUpTdVQwMEY3NUVlejg1RFpBRUNkSDh5VFBoTzY5aURyMTN2QmVvOGwwQ1dmNUM0aTJJSkUyVFZS0gGaAUFVX3lxTE9KYlVJMXdLYzE5TmNkNkNGMnNGS2dEd0JPR0xvbm1yRkttT1EzZm9LWTZFZ0tVQnBIMW9OMVlNZWVLdlpxQWM3b1NrTEdMYTh1MVRYMlMyMzJjYkxtTVhEVW91eS1wMFZ2LWVsMk1ldGdNTy1mZzlrQjFJNkhRVTMyR0ZwcktxMmdHbWphekdfN2JDbGI1NlB2ZWc?oc=5",
@@ -1111,73 +1186,7 @@
       "summary": "Universal Credit back online six days after cyber attack hit DWP  BBC",
       "category": "UC",
       "ago": "1d ago"
-    },
-    {
-      "id": "CBMiswFBVV95cUxNVXR4Vkg4dmo4TU81Wl96UWNEc1FjcE9qNmthYUNsbmhYZU84aTJSekhQczNDNHFQQUVMUEhQYTk4akRkVE14dFZRcGtIcVhReklRZ01kSDFRT0V1NDR0X3NIT0N0dkRuQ3JVYm9qNG45RTNyVVVVcTlrX195UEd6OFRQdkhpTEFYMDU0ajR2ZVo1WkViZGJZYlhZUUk3WkN0UVh3Ym1lcmxJTGFnN2pJZW9Tbw",
-      "title": "Universal credit back online after cyber attack, DWP confirms - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXR4Vkg4dmo4TU81Wl96UWNEc1FjcE9qNmthYUNsbmhYZU84aTJSekhQczNDNHFQQUVMUEhQYTk4akRkVE14dFZRcGtIcVhReklRZ01kSDFRT0V1NDR0X3NIT0N0dkRuQ3JVYm9qNG45RTNyVVVVcTlrX195UEd6OFRQdkhpTEFYMDU0ajR2ZVo1WkViZGJZYlhZUUk3WkN0UVh3Ym1lcmxJTGFnN2pJZW9Tbw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-02T11:44:00.000Z",
-      "summary": "Universal credit back online after cyber attack, DWP confirms  The Independent",
-      "category": "UC",
-      "ago": "2d ago"
-    },
-    {
-      "id": "CBMipwFBVV95cUxPWUR2U2YtQTFmZnotYmtlMG9DRE04LTFNbzVMY0tsUWdGWHJsVENMSlFFUGFpUTNpbkNWRGJtbWlVVlpPTWI1TVFJTmc3eDBsbms4S25qOHVqa1VnZERkZWVpSS1GcTdnU3NldmlDVm9pQ0Jtd2NEQmpQVWdNZUJOZ3ZmSDdzMU90MVRmV0g0UEpYVzQzMzc2VUJSR3VuZlNPUkFCa08yUQ",
-      "title": "Residents warned to be alert to DWP scam messages - Wandsworth Borough Council",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUR2U2YtQTFmZnotYmtlMG9DRE04LTFNbzVMY0tsUWdGWHJsVENMSlFFUGFpUTNpbkNWRGJtbWlVVlpPTWI1TVFJTmc3eDBsbms4S25qOHVqa1VnZERkZWVpSS1GcTdnU3NldmlDVm9pQ0Jtd2NEQmpQVWdNZUJOZ3ZmSDdzMU90MVRmV0g0UEpYVzQzMzc2VUJSR3VuZlNPUkFCa08yUQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-02T08:00:00.000Z",
-      "summary": "Residents warned to be alert to DWP scam messages  Wandsworth Borough Council",
-      "category": "DWP",
-      "ago": "13d ago"
-    },
-    {
-      "id": "CBMigAFBVV95cUxPTXdsMjJnSUo4a0loZkVPSUZhMm5GTEVsdTNEcnIzNkp0MEdaVlBwUl8yWWNhLWlhVzRPT0t4YnBEVHRlc2tpWkt4d3hPNVpwRTRMMTBZaEt2THY5dHVNbDV0U2xERHlSR21KbGFBYUh3aW9QTTUxVUZ3UjdvTDJDUw",
-      "title": "Universal credit back online after cyber attack, DWP confirms - Yahoo News UK",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTXdsMjJnSUo4a0loZkVPSUZhMm5GTEVsdTNEcnIzNkp0MEdaVlBwUl8yWWNhLWlhVzRPT0t4YnBEVHRlc2tpWkt4d3hPNVpwRTRMMTBZaEt2THY5dHVNbDV0U2xERHlSR21KbGFBYUh3aW9QTTUxVUZ3UjdvTDJDUw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-02T08:00:00.000Z",
-      "summary": "Universal credit back online after cyber attack, DWP confirms  Yahoo News UK",
-      "category": "UC",
-      "ago": "13d ago"
-    },
-    {
-      "id": "CBMicEFVX3lxTE9TNkc4Z3hlWWZ2TGNXeDRVQWlxMFF0WURObGhsOVlXcUZHMS1HSFNUTmZuSmpXWDNrZTdkMkJBQ25wT2xWRy04WkRwSWRUMDd6Y2s0MEdtM1FBN09wWFhxUWFla0w4bVJ6akYyTmQ5aEU",
-      "title": "UK restores Universal Credit online service after cyberattack - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TNkc4Z3hlWWZ2TGNXeDRVQWlxMFF0WURObGhsOVlXcUZHMS1HSFNUTmZuSmpXWDNrZTdkMkJBQ25wT2xWRy04WkRwSWRUMDd6Y2s0MEdtM1FBN09wWFhxUWFla0w4bVJ6akYyTmQ5aEU?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-02T08:00:00.000Z",
-      "summary": "UK restores Universal Credit online service after cyberattack  The Next Web",
-      "category": "UC",
-      "ago": "14d ago"
-    },
-    {
-      "id": "CBMixwFBVV95cUxPMlEyRVBST3JjaU9INzhvRUl2UHlGb0FQN2YyYWFhYlJyeUU0REFXNW1mak5HSEFBZW5Da2VmQjRfbUZFZjZYWC1GLWZETzdXcUNBWEYzN2EtZ3BhNjliWGI5WDFYQTJqQWtKdGlDakxjd2x1cVZhMlZRWTlsODdvZkFRekxRWFdzTkp0TE1HSWJ2b0VIc3Q5THBzcGYwdTRhc1QyZEo4U1RZbTFVLVhtWjlKOFBMVFMtSm5oRktvMFJsQlRxREcw",
-      "title": "December 2026 DWP benefits and pension payment dates plus cost of living support - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlEyRVBST3JjaU9INzhvRUl2UHlGb0FQN2YyYWFhYlJyeUU0REFXNW1mak5HSEFBZW5Da2VmQjRfbUZFZjZYWC1GLWZETzdXcUNBWEYzN2EtZ3BhNjliWGI5WDFYQTJqQWtKdGlDakxjd2x1cVZhMlZRWTlsODdvZkFRekxRWFdzTkp0TE1HSWJ2b0VIc3Q5THBzcGYwdTRhc1QyZEo4U1RZbTFVLVhtWjlKOFBMVFMtSm5oRktvMFJsQlRxREcw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-02T04:43:00.000Z",
-      "summary": "December 2026 DWP benefits and pension payment dates plus cost of living support  The Independent",
-      "category": "DWP",
-      "ago": "2d ago"
-    },
-    {
-      "id": "CBMi2gFBVV95cUxNT042RmtTLWY4emFjck9Bd0R4S01ic1AwRHA0cjhONjFzR2gzbFJxWDllUFo3VEVQaEJUZHNwZUxpR0FoOHdzQ3U0YmtsNnZjWVFNZzhyck9wdmFxYmstWWd4X2hETGZ3OWpWVW5wMVZGbGJEbmkwWTFCOTlXcmU2NGtpV0lUbnVaV3hieFZyVjRWRXJTOEdSMk9FMURLam5QVXdFazlLODY2YndYNFVfUmV3bm5HNkpzQ3NsejRvS0dIRFNoMDFyZW1ZZGhFQkp0cDZsNUdqbDdDUQ",
-      "title": "Have my details been stolen in the DWP cyber attack? - This is Money",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT042RmtTLWY4emFjck9Bd0R4S01ic1AwRHA0cjhONjFzR2gzbFJxWDllUFo3VEVQaEJUZHNwZUxpR0FoOHdzQ3U0YmtsNnZjWVFNZzhyck9wdmFxYmstWWd4X2hETGZ3OWpWVW5wMVZGbGJEbmkwWTFCOTlXcmU2NGtpV0lUbnVaV3hieFZyVjRWRXJTOEdSMk9FMURLam5QVXdFazlLODY2YndYNFVfUmV3bm5HNkpzQ3NsejRvS0dIRFNoMDFyZW1ZZGhFQkp0cDZsNUdqbDdDUQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-01T16:37:08.000Z",
-      "summary": "Have my details been stolen in the DWP cyber attack?  This is Money",
-      "category": "DWP",
-      "ago": "0d ago"
     }
   ],
-  "lastUpdated": "2026-12-27T14:18:34.952Z"
+  "lastUpdated": "2026-12-28T17:35:28.545Z"
 }
