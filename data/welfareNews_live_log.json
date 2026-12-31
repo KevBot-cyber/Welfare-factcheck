@@ -1,18 +1,23 @@
 {
-  "totalIncidents": 8,
+  "totalIncidents": 7,
   "byTerm": {
-    "welfare bill": 3,
+    "welfare bill": 4,
     "benefit cheat": 1,
-    "benefits bill hits": 2,
-    "scrounger": 1,
-    "not disabled": 1
+    "benefits bill hits": 2
   },
   "byCategory": {
-    "Economic_Scapegoating_Bill": 5,
-    "Classic_DWP_Slurs": 2,
-    "Fake_Disability_Malingering": 1
+    "Economic_Scapegoating_Bill": 6,
+    "Classic_DWP_Slurs": 1
   },
   "incidents": [
+    {
+      "term": "welfare bill",
+      "category": "Economic_Scapegoating_Bill",
+      "title": "Department for Work and Pensions hands staff £16million in bonuses as welfare bill soars - GB News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHd3dk1lTXJBOHVKTzR3REFjcERTM1NmbzZzZWRXckpZa3J4aDNVSkNXYWc3d0Racm1KMTNfQ1dPOUZqTzhpRmZkNThRX2F1WkdkTnNJYU9CMnlvd1VEMG9ubHAwQmc1clRiQXUxVzhEZzM3RUZqYUthNzM2aENJREsteGc3MnVMbF9xdEllU3F6bW5ReEEtN2puUEdzS1RLRVlXejViaHhuTzdlOTFXdXlMMA?oc=5",
+      "date": "2026-12-31T10:27:11.000Z",
+      "source": "Google News"
+    },
     {
       "term": "welfare bill",
       "category": "Economic_Scapegoating_Bill",
@@ -60,25 +65,64 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX1Q5aXl3aFQydVM5V3Q3ZHM0OFRzT3M2NWZnaHI2LVdLX1Y5emFucTlrX1RjbUo2TGFXcjFCbXNoS3JoY3YtbDA0R2gtWmgwc2NkNGRzOUt0ZUlfRU44VFJTSGV3S2p1UDYtanZ3dXFRdFBVdllVNUVhbXJpbHkzdDdjdUdLQQ?oc=5",
       "date": "2026-12-14T09:42:00.000Z",
       "source": "Google News"
-    },
-    {
-      "term": "scrounger",
-      "category": "Classic_DWP_Slurs",
-      "title": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’ | Reform UK - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1EwUWxsOEY2UGEwREplVWxBZTlFZG5RdzBzdzNfdEpVUnZveFFmNVFSLWV1R2VKUlJUZ0dPSy10dmEwRVZHZno3Y2U4N0ItWXhfbW5qYm4weWNEMkg2OWJfSmt3bFpQdnlUdVZjZ0l4VWh3MnU0am5VNmhSTDZ2dnZWOGpaajRBeFh0NW1PWi0yQWw1VURQaUNSRG9OMk9ELXZCS0FMdEV1N29tWnlhSHJReE5OemFU?oc=5",
-      "date": "2026-12-11T08:00:00.000Z",
-      "source": "Google News"
-    },
-    {
-      "term": "not disabled",
-      "category": "Fake_Disability_Malingering",
-      "title": "Message from members of PIP review to ministers: remove barriers, not disabled people’s benefits",
-      "link": "https://www.disabilitynewsservice.com/message-from-members-of-pip-review-to-ministers-remove-barriers-not-disabled-peoples-benefits/",
-      "date": "2026-12-10T17:50:36.000Z",
-      "source": "DNS"
     }
   ],
   "articles": [
+    {
+      "id": "CBMiswFBVV95cUxNdHd3dk1lTXJBOHVKTzR3REFjcERTM1NmbzZzZWRXckpZa3J4aDNVSkNXYWc3d0Racm1KMTNfQ1dPOUZqTzhpRmZkNThRX2F1WkdkTnNJYU9CMnlvd1VEMG9ubHAwQmc1clRiQXUxVzhEZzM3RUZqYUthNzM2aENJREsteGc3MnVMbF9xdEllU3F6bW5ReEEtN2puUEdzS1RLRVlXejViaHhuTzdlOTFXdXlMMA",
+      "title": "Department for Work and Pensions hands staff £16million in bonuses as welfare bill soars - GB News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHd3dk1lTXJBOHVKTzR3REFjcERTM1NmbzZzZWRXckpZa3J4aDNVSkNXYWc3d0Racm1KMTNfQ1dPOUZqTzhpRmZkNThRX2F1WkdkTnNJYU9CMnlvd1VEMG9ubHAwQmc1clRiQXUxVzhEZzM3RUZqYUthNzM2aENJREsteGc3MnVMbF9xdEllU3F6bW5ReEEtN2puUEdzS1RLRVlXejViaHhuTzdlOTFXdXlMMA?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-31T10:27:11.000Z",
+      "summary": "Department for Work and Pensions hands staff £16million in bonuses as welfare bill soars  GB News",
+      "category": "Budget",
+      "ago": "0d ago"
+    },
+    {
+      "id": "CBMinAFBVV95cUxOc3NJa2lQZ2JRUUhBa0Fyc3RKUEtsZE1MV1lRUTJmWjZNS2R4bE1ST2FsQ2FxVjFFRlgwRE91WkNzd05Ma3I4c0lPV0luOEpHb3IxY2VadWw1YjZTY2hnRWVCX3FSRk5BWEVlT2hIN0xFZXdYajZzS0hoSTBSLTV6ZldfVm1HYTZNWFV3eWNoSGdoRDBQM1RONEwwU0M",
+      "title": "Anxiety and depression benefits bill double that of any other illness - Daily Mail",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3NJa2lQZ2JRUUhBa0Fyc3RKUEtsZE1MV1lRUTJmWjZNS2R4bE1ST2FsQ2FxVjFFRlgwRE91WkNzd05Ma3I4c0lPV0luOEpHb3IxY2VadWw1YjZTY2hnRWVCX3FSRk5BWEVlT2hIN0xFZXdYajZzS0hoSTBSLTV6ZldfVm1HYTZNWFV3eWNoSGdoRDBQM1RONEwwU0M?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-30T14:50:07.000Z",
+      "summary": "Anxiety and depression benefits bill double that of any other illness  Daily Mail",
+      "category": "Budget",
+      "ago": "1d ago"
+    },
+    {
+      "id": "CBMirAFBVV95cUxPbTFJMGp1ckJVQU5KdUpWODd2NVFYQnktTjJzR1ZyWFo2akc0SnRHWm9GWklBNU01R0hMYWVJTUZjck1wLU5DWm9YRHh0YW4xSlJzS0dCSUhSTHhFdjg3VV9zekV2N2ZpRUY3RzZJdzFZNlZqZlNfR0xfVjgyS096WkY3amtsRWt3TzVDNG4yQVpDMGdWMFpMMkF2cGRjcWxEaVZXWlJ5Ync5TFB30gGyAUFVX3lxTE94RkhtX2N6SUcwS24wZ3lnbUVJZUNlV3RBd3NwX203MThkS0JiV3ZDUVBkbHR1MmpoeXMxRUlqTnlXVFVRbGRoRkRxdVg4b3dhTkJUVWFubTlQVXJBZTdMVlBKTWtLRUxvOUYzbjROd3g4M3J5bmJOYnBwRF9YOEcxTUtIOUVmOUFvSG1QdjNRMWNUN2E5bl94RGZUek45YTd0VDlwZFRoNUJlRnFCTXh6emc",
+      "title": "DWP confirms state pension payment date changes for January - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbTFJMGp1ckJVQU5KdUpWODd2NVFYQnktTjJzR1ZyWFo2akc0SnRHWm9GWklBNU01R0hMYWVJTUZjck1wLU5DWm9YRHh0YW4xSlJzS0dCSUhSTHhFdjg3VV9zekV2N2ZpRUY3RzZJdzFZNlZqZlNfR0xfVjgyS096WkY3amtsRWt3TzVDNG4yQVpDMGdWMFpMMkF2cGRjcWxEaVZXWlJ5Ync5TFB30gGyAUFVX3lxTE94RkhtX2N6SUcwS24wZ3lnbUVJZUNlV3RBd3NwX203MThkS0JiV3ZDUVBkbHR1MmpoeXMxRUlqTnlXVFVRbGRoRkRxdVg4b3dhTkJUVWFubTlQVXJBZTdMVlBKTWtLRUxvOUYzbjROd3g4M3J5bmJOYnBwRF9YOEcxTUtIOUVmOUFvSG1QdjNRMWNUN2E5bl94RGZUek45YTd0VDlwZFRoNUJlRnFCTXh6emc?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-30T11:01:00.000Z",
+      "summary": "DWP confirms state pension payment date changes for January  Daily Express",
+      "category": "DWP",
+      "ago": "1d ago"
+    },
+    {
+      "id": "CBMidkFVX3lxTE9CVGFLTjV3Q3pyTXRBZTdlWEx6VjRTM1RQaUxaLXN0QXZLWE1EQkdVMHM3QmZWaUNxNTc0QU1yc1VJS3VWX0F4ZWNKZFFjWE8wbTRWQU84aGFDTk5jUi1Kb0dDcWk1emIzRFlFdWVPN0VVQ2VfaGc",
+      "title": "DWP confirms key 2027 date change for benefit and pension payments - Yahoo News UK",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CVGFLTjV3Q3pyTXRBZTdlWEx6VjRTM1RQaUxaLXN0QXZLWE1EQkdVMHM3QmZWaUNxNTc0QU1yc1VJS3VWX0F4ZWNKZFFjWE8wbTRWQU84aGFDTk5jUi1Kb0dDcWk1emIzRFlFdWVPN0VVQ2VfaGc?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-30T10:36:00.000Z",
+      "summary": "DWP confirms key 2027 date change for benefit and pension payments  Yahoo News UK",
+      "category": "DWP",
+      "ago": "1d ago"
+    },
+    {
+      "id": "CBMirAFBVV95cUxQcl9SZmZBR3kzUmJya09HWFQtaWlXTE1CQ1QwWEdHWExkclJQT3FGeGNLZjAzMS1QQXRrVm9EWk1JR2Fod1FnNWpCV1VCZTd2VUwzRGItaEdCdXJxb19Xd05tS0owUzFuOTdtZlMwTlVIZzFlTDA4b2pzV3hlcHRfUVBWUTNJQ2dKVTg1TmJSWkpKeklzTTAtVHlwem81WjZPMlNtSllxNzM4YmNt0gGyAUFVX3lxTE9qRWd1Y1FlXzhzRGs4eWhkYXFydEFBUnp3QV9ZMkJuSmVaNFVIeUNqR2prTDFPSzN5WTFHVjNteHVNM3dZSW9QRkdyd3NMdEN3U1BySnhTVVJLNE9FakI2YzZHR2k5bHJjRGNMRW5yaXBLSWxPS0pxLUZKY2wyVzVXNkJiLVNSV0lNdnI0T3N0ZHF0Z2tKS0xRUldIQkJCakdNVncwUG9Sbjl6N0xmcHV3b3c",
+      "title": "DWP confirms new 2027 rates for Universal Credit, State Pension and PIP - Daily Express",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcl9SZmZBR3kzUmJya09HWFQtaWlXTE1CQ1QwWEdHWExkclJQT3FGeGNLZjAzMS1QQXRrVm9EWk1JR2Fod1FnNWpCV1VCZTd2VUwzRGItaEdCdXJxb19Xd05tS0owUzFuOTdtZlMwTlVIZzFlTDA4b2pzV3hlcHRfUVBWUTNJQ2dKVTg1TmJSWkpKeklzTTAtVHlwem81WjZPMlNtSllxNzM4YmNt0gGyAUFVX3lxTE9qRWd1Y1FlXzhzRGs4eWhkYXFydEFBUnp3QV9ZMkJuSmVaNFVIeUNqR2prTDFPSzN5WTFHVjNteHVNM3dZSW9QRkdyd3NMdEN3U1BySnhTVVJLNE9FakI2YzZHR2k5bHJjRGNMRW5yaXBLSWxPS0pxLUZKY2wyVzVXNkJiLVNSV0lNdnI0T3N0ZHF0Z2tKS0xRUldIQkJCakdNVncwUG9Sbjl6N0xmcHV3b3c?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-30T09:33:00.000Z",
+      "summary": "DWP confirms new 2027 rates for Universal Credit, State Pension and PIP  Daily Express",
+      "category": "PIP",
+      "ago": "1d ago"
+    },
     {
       "id": "CBMilwFBVV95cUxOU2wxY0l3Wkh0OGs5VEpFYk1MYXhBb0wtbGhubXZYT2hTVk9hV29hOFZXenFJOXJtXzdsd0l1NFNLdE8tZGJtS290a1ZoVVBoaXgxTm8yVDM0TkVtbE1yc2VsLTZIcFlWeE1HZ1NROFAxNEQzaFg3dnZ3ZEJyVEh0TlJza0VKeVNNT3RjYTQzelFfNmVIS2dz",
       "title": "The areas where PIP reforms are likely to hit claimants the hardest - The i Paper",
@@ -102,6 +146,17 @@
       "ago": "1d ago"
     },
     {
+      "id": "CBMikAFBVV95cUxPT0EweTk1cHhOa24yN25senZTNVZkNXd6WEZZeUM1cC1tOE5fU2FmZ21lY1d6bDJfRXUtVVNvT1VUOFI3dHZvWXBrQ3NTUE5icjdpV1RoamVXNm1Fa1pzYkRLZWU4Qmh1ZmFHTzJtYVpUcWNRZkNjMkpGNVNvU0xGZ0FIbVpsVGlaY0cyNHRCaWU",
+      "title": "DWP staff handed £17m in bonuses - despite losing £10bn in benefit overpayments - LBC",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT0EweTk1cHhOa24yN25senZTNVZkNXd6WEZZeUM1cC1tOE5fU2FmZ21lY1d6bDJfRXUtVVNvT1VUOFI3dHZvWXBrQ3NTUE5icjdpV1RoamVXNm1Fa1pzYkRLZWU4Qmh1ZmFHTzJtYVpUcWNRZkNjMkpGNVNvU0xGZ0FIbVpsVGlaY0cyNHRCaWU?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-29T18:55:24.000Z",
+      "summary": "DWP staff handed £17m in bonuses - despite losing £10bn in benefit overpayments  LBC",
+      "category": "DWP",
+      "ago": "2d ago"
+    },
+    {
       "id": "CBMilAFBVV95cUxPNVJ1NzRzeDIxN3lJMDNlXzM3dU52UWZQQWJ1LTZrb2M0akRtaVpzX29YQXhzQzZGS2FQakZRX3hlOXNZdDNTR01TdUhoQTh1c1FaSmxnMmdSM19ENXJ2bUl0SkdTVi1pNnlaNlBQTUc1WjdQQ1h0R21UdWpsX2JwTFZBNmtIeF8yYUJaczhWelhPckhn",
       "title": "When will DWP payments arrive over New Year’s? Here’s what you need to know - The Independent",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNVJ1NzRzeDIxN3lJMDNlXzM3dU52UWZQQWJ1LTZrb2M0akRtaVpzX29YQXhzQzZGS2FQakZRX3hlOXNZdDNTR01TdUhoQTh1c1FaSmxnMmdSM19ENXJ2bUl0SkdTVi1pNnlaNlBQTUc1WjdQQ1h0R21UdWpsX2JwTFZBNmtIeF8yYUJaczhWelhPckhn?oc=5",
@@ -111,6 +166,17 @@
       "summary": "When will DWP payments arrive over New Year’s? Here’s what you need to know  The Independent",
       "category": "DWP",
       "ago": "1d ago"
+    },
+    {
+      "id": "CBMijgFBVV95cUxNRmNKNEc2UjhiMnhUOHVHNk1HY2x4bHgxdEtXbS1lMVhXR3hvUTd3cm1lUFZCcGVHUlNwWnpXQ3o3Y1ZfbEhiZlRHLWR1cjZ6dG5TTkFnVk4tVE5CS0FSTkZUOGtWNG90YnpJX1NUSE1YdE9hdlg5eWdrWHpzV0wteEVrTzhzdTNWbGlyWnVn",
+      "title": "DWP confirms benefit and pension payment date changes for New Year - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmNKNEc2UjhiMnhUOHVHNk1HY2x4bHgxdEtXbS1lMVhXR3hvUTd3cm1lUFZCcGVHUlNwWnpXQ3o3Y1ZfbEhiZlRHLWR1cjZ6dG5TTkFnVk4tVE5CS0FSTkZUOGtWNG90YnpJX1NUSE1YdE9hdlg5eWdrWHpzV0wteEVrTzhzdTNWbGlyWnVn?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-29T16:54:09.000Z",
+      "summary": "DWP confirms benefit and pension payment date changes for New Year  Yahoo Finance UK",
+      "category": "DWP",
+      "ago": "2d ago"
     },
     {
       "id": "CBMipgFBVV95cUxOSzRUR05qTE5FUFc2UGRjUXBLR2xUUHJxQ3VIOHhMMHdsRUI2akxwVk8zbnV6c2lkeGFvcVBaY1kxQkUyclE3a0dzdnQ0SEtHQ1VPY1dlLXp2QzRlTEpjX3JiQzlyYjV2Qzg5MlJDZzJNZk1ueE41WWVONjA5LWpSWmYzczhaTUd6V2pYYnZ5b1hfWkVuSDBXaEZyTk1uN3o1SHY4YktR",
@@ -135,6 +201,17 @@
       "ago": "1d ago"
     },
     {
+      "id": "CBMimgFBVV95cUxPYmVYVjVaVXdTZW1GOFdRVnBqRFNoZ3NOa3pVQXlfQ2VMNm9sM2x4RkI1ZTVaOFpMWjMzYzEwRDZTRnllWmQwNjJNdmIza0dJYmJyMFBvaTRxME9memxGMFlkcXdWSGFmaVBoSHJJQWxsV25fLTl2VlA2dF9wYkIwYzBycXN5U2dyRjlIX1dOT3RnMDlIdWJsaW1n",
+      "title": "DWP confirms January 2027 payment dates for Universal Credit, PIP and pensions - East Anglian Daily Times",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmVYVjVaVXdTZW1GOFdRVnBqRFNoZ3NOa3pVQXlfQ2VMNm9sM2x4RkI1ZTVaOFpMWjMzYzEwRDZTRnllWmQwNjJNdmIza0dJYmJyMFBvaTRxME9memxGMFlkcXdWSGFmaVBoSHJJQWxsV25fLTl2VlA2dF9wYkIwYzBycXN5U2dyRjlIX1dOT3RnMDlIdWJsaW1n?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-29T10:35:46.000Z",
+      "summary": "DWP confirms January 2027 payment dates for Universal Credit, PIP and pensions  East Anglian Daily Times",
+      "category": "PIP",
+      "ago": "2d ago"
+    },
+    {
       "id": "CBMirgFBVV95cUxOWXI2VTFGZjh1dS1zOW9FRGpwWF92d19RZTlYOEw5bHVYTEZUSlFOalI3NlEydGhlaGVEc1FwaFk4bXFrQmtGcHRmVjJ2VVN5OWlWMUNfVTlhSTlyLW1Ua1had1U0SFptV0lnQWRNTXczUW5mNE92Y25sWTJDRjZWUXcyZG9vLWE3Qmcza1UzTWVySzR5NnJ1ckJjUDNpd3l3c296OFlRdGZucE85eUE",
       "title": "DWP pays £17m in bonuses despite record benefit overpayments - The Telegraph",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWXI2VTFGZjh1dS1zOW9FRGpwWF92d19RZTlYOEw5bHVYTEZUSlFOalI3NlEydGhlaGVEc1FwaFk4bXFrQmtGcHRmVjJ2VVN5OWlWMUNfVTlhSTlyLW1Ua1had1U0SFptV0lnQWRNTXczUW5mNE92Y25sWTJDRjZWUXcyZG9vLWE3Qmcza1UzTWVySzR5NnJ1ckJjUDNpd3l3c296OFlRdGZucE85eUE?oc=5",
@@ -157,6 +234,17 @@
       "ago": "1d ago"
     },
     {
+      "id": "CBMiugFBVV95cUxNcEtiZGl0TU5HSmljTlN1RkFrZko2WGxsU1BxMHVpOGtrUzFaaTYyVWZxRTgtUUxCclNPX1gzUkZjTU5VZzBSdUpSVjBfNVNKUTR0RTR0bEgxZ3N4cG02VWl5NnU0ZUVNdFN5VnFXZlVEZHZ1TkIybzNnRVR4OGg3OW13amxCLTJnd19pbGkxMnFWc29oTWhiOEF5RF9hbDRfWmtpRlhIdDZiVXBTeWhQQUdIMWhiamNjRFE",
+      "title": "New 2027 rates for Universal Credit, state pension and PIP shared by DWP - The Independent",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcEtiZGl0TU5HSmljTlN1RkFrZko2WGxsU1BxMHVpOGtrUzFaaTYyVWZxRTgtUUxCclNPX1gzUkZjTU5VZzBSdUpSVjBfNVNKUTR0RTR0bEgxZ3N4cG02VWl5NnU0ZUVNdFN5VnFXZlVEZHZ1TkIybzNnRVR4OGg3OW13amxCLTJnd19pbGkxMnFWc29oTWhiOEF5RF9hbDRfWmtpRlhIdDZiVXBTeWhQQUdIMWhiamNjRFE?oc=5",
+      "source": "Google News",
+      "outlet": "Google News DWP Welfare",
+      "published": "2026-12-29T05:31:00.000Z",
+      "summary": "New 2027 rates for Universal Credit, state pension and PIP shared by DWP  The Independent",
+      "category": "PIP",
+      "ago": "2d ago"
+    },
+    {
       "id": "CBMihwFBVV95cUxOUk1fcW1LZlY5MDMyQlNOTFZadkoxMWtsTHVTOXVlaTQ4dDhZblhSYXVQYV9mQ1NEWXZia1pmRW1xYWFhSE1PQWNHeDFCLXp4ZndMZnJjaEVoNElRS0VGYk13TXNpam1qZUNHNklwN1ZDcG50RlZTSjU4T2Fvay1vQm5aNlU2Rlk",
       "title": "Trump signs major veteran benefits bill into law - AOL.co.uk",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUk1fcW1LZlY5MDMyQlNOTFZadkoxMWtsTHVTOXVlaTQ4dDhZblhSYXVQYV9mQ1NEWXZia1pmRW1xYWFhSE1PQWNHeDFCLXp4ZndMZnJjaEVoNElRS0VGYk13TXNpam1qZUNHNklwN1ZDcG50RlZTSjU4T2Fvay1vQm5aNlU2Rlk?oc=5",
@@ -177,6 +265,17 @@
       "summary": "Trump signs major veteran benefits bill into law  AOL.com",
       "category": "Budget",
       "ago": "1d ago"
+    },
+    {
+      "id": "CBMigwFBVV95cUxObDZGS2RUMG1WUzZqckRZNkpTZlZ3S1E3V2dCMHF1S0NHQkM2TU92QXFkUEFpUl9pd0pMWnJYNW1jYndwVUpqamFLeFBJR1V3cXhKSVpySHJIVXVfQVpWQTBuei1sWDBQQ3dYV3JSd1Uwa2htNUh3YVhDdVU5ZU1lMWJKaw",
+      "title": "Trump signs major veteran benefits bill into law - AOL.ca",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObDZGS2RUMG1WUzZqckRZNkpTZlZ3S1E3V2dCMHF1S0NHQkM2TU92QXFkUEFpUl9pd0pMWnJYNW1jYndwVUpqamFLeFBJR1V3cXhKSVpySHJIVXVfQVpWQTBuei1sWDBQQ3dYV3JSd1Uwa2htNUh3YVhDdVU5ZU1lMWJKaw?oc=5",
+      "source": "Google News",
+      "outlet": "Google News Welfare Bill",
+      "published": "2026-12-28T18:48:35.000Z",
+      "summary": "Trump signs major veteran benefits bill into law  AOL.ca",
+      "category": "Budget",
+      "ago": "3d ago"
     },
     {
       "id": "CBMirgFBVV95cUxPMGdreWlUSWlqdjhCTTRYLWRvQW1PSXM4UXdrUmwtLU54Z1NndjljT3JpZXRzdkVfZzNNV3J1cmZTb1VfX3NiaElSOUNKeVJxT1pFN3pTNnBLYjRFSzB6WTJ6YkQ2VEs3V0NRbmNXSHRqaXlzNnhKNUtRbFpFa3hxZmJRbEZyOUhpdFdkYUExeTVGRFk5eHhReE1lbFdYM19sa3RUU0hxQzE0Z2EyWXc",
@@ -1068,117 +1167,7 @@
       "summary": "DWP confirms exact dates for Christmas 2026 state pension payments - full list  Daily Express",
       "category": "DWP",
       "ago": "7d ago"
-    },
-    {
-      "id": "CBMiqgFBVV95cUxNaFQ5WktPN2twR3d5ajUwRjF3bTc1VWRxeDBCajV3aEgtc3Y4SUhUSWI5NkMya0trMW9LVnR2UE5lbERGdDBfeUVMS1c1VE5XRWlMMUF0V0Z1R25tWTNMOEE2NFNueXdSWnNTWkZfLTFFcGpJRU9wVVZTRGNCcDFXTVdfdVFId2VOamVGWElWczdBalFqeFNneVRTZktUTWdfendGN2xoQkM4UdIBrwFBVV95cUxORE8xcWd6NFlheHRQZllnSFpoc2tJeVdOSER1SUdGdmlwV0pZUURFUUhFQzFQVWp0M0xjbTE4b2dBRVFfX1ZBa0czaEp2UVE3RzBQMUJOWGJPRVBCYnFlX0tOcDI4NGJ1WHE0cmJVYUh0TnhiUUpRQmxYa3lNSXVFUEM5Q2FnWm5GV2Jud0ZFbXlScnQzeVpDTXRpMUl6dlNKMUJWeGFzNk5WZzlybFZJ",
-      "title": "Millions to get up to £1,485 in DWP payments before 2027 - check eligibility - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFQ5WktPN2twR3d5ajUwRjF3bTc1VWRxeDBCajV3aEgtc3Y4SUhUSWI5NkMya0trMW9LVnR2UE5lbERGdDBfeUVMS1c1VE5XRWlMMUF0V0Z1R25tWTNMOEE2NFNueXdSWnNTWkZfLTFFcGpJRU9wVVZTRGNCcDFXTVdfdVFId2VOamVGWElWczdBalFqeFNneVRTZktUTWdfendGN2xoQkM4UdIBrwFBVV95cUxORE8xcWd6NFlheHRQZllnSFpoc2tJeVdOSER1SUdGdmlwV0pZUURFUUhFQzFQVWp0M0xjbTE4b2dBRVFfX1ZBa0czaEp2UVE3RzBQMUJOWGJPRVBCYnFlX0tOcDI4NGJ1WHE0cmJVYUh0TnhiUUpRQmxYa3lNSXVFUEM5Q2FnWm5GV2Jud0ZFbXlScnQzeVpDTXRpMUl6dlNKMUJWeGFzNk5WZzlybFZJ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-11T09:43:00.000Z",
-      "summary": "Millions to get up to £1,485 in DWP payments before 2027 - check eligibility  Daily Express",
-      "category": "DWP",
-      "ago": "4d ago"
-    },
-    {
-      "id": "CBMiuAFBVV95cUxPN1EwUWxsOEY2UGEwREplVWxBZTlFZG5RdzBzdzNfdEpVUnZveFFmNVFSLWV1R2VKUlJUZ0dPSy10dmEwRVZHZno3Y2U4N0ItWXhfbW5qYm4weWNEMkg2OWJfSmt3bFpQdnlUdVZjZ0l4VWh3MnU0am5VNmhSTDZ2dnZWOGpaajRBeFh0NW1PWi0yQWw1VURQaUNSRG9OMk9ELXZCS0FMdEV1N29tWnlhSHJReE5OemFU",
-      "title": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’ | Reform UK - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1EwUWxsOEY2UGEwREplVWxBZTlFZG5RdzBzdzNfdEpVUnZveFFmNVFSLWV1R2VKUlJUZ0dPSy10dmEwRVZHZno3Y2U4N0ItWXhfbW5qYm4weWNEMkg2OWJfSmt3bFpQdnlUdVZjZ0l4VWh3MnU0am5VNmhSTDZ2dnZWOGpaajRBeFh0NW1PWi0yQWw1VURQaUNSRG9OMk9ELXZCS0FMdEV1N29tWnlhSHJReE5OemFU?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-11T08:00:00.000Z",
-      "summary": "Reform’s leader on Bolton council calls disabled resident a ‘scrounger’ | Reform UK  The Guardian",
-      "category": "DWP",
-      "ago": "11d ago"
-    },
-    {
-      "id": "CBMiqgFBVV95cUxNaFQ5WktPN2twR3d5ajUwRjF3bTc1VWRxeDBCajV3aEgtc3Y4SUhUSWI5NkMya0trMW9LVnR2UE5lbERGdDBfeUVMS1c1VE5XRWlMMUF0V0Z1R25tWTNMOEE2NFNueXdSWnNTWkZfLTFFcGpJRU9wVVZTRGNCcDFXTVdfdVFId2VOamVGWElWczdBalFqeFNneVRTZktUTWdfendGN2xoQkM4UQ",
-      "title": "Millions to get up to £1,485 in DWP payments before 2027 - check eligibility - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFQ5WktPN2twR3d5ajUwRjF3bTc1VWRxeDBCajV3aEgtc3Y4SUhUSWI5NkMya0trMW9LVnR2UE5lbERGdDBfeUVMS1c1VE5XRWlMMUF0V0Z1R25tWTNMOEE2NFNueXdSWnNTWkZfLTFFcGpJRU9wVVZTRGNCcDFXTVdfdVFId2VOamVGWElWczdBalFqeFNneVRTZktUTWdfendGN2xoQkM4UQ?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-11T08:00:00.000Z",
-      "summary": "Millions to get up to £1,485 in DWP payments before 2027 - check eligibility  Daily Express",
-      "category": "DWP",
-      "ago": "14d ago"
-    },
-    {
-      "id": "https://www.disabilitynewsservice.com/?p=35250",
-      "title": "Message from members of PIP review to ministers: remove barriers, not disabled people’s benefits",
-      "link": "https://www.disabilitynewsservice.com/message-from-members-of-pip-review-to-ministers-remove-barriers-not-disabled-peoples-benefits/",
-      "source": "DNS",
-      "outlet": "Disability News Service",
-      "published": "2026-12-10T17:50:36.000Z",
-      "summary": "Five disabled members of the steering group that led a review for the government on personal independence payment (PIP) have called on ministers to accept their recommendations and reject any cuts to disability benefits.",
-      "category": "PIP",
-      "ago": "0d ago"
-    },
-    {
-      "id": "https://www.disabilitynewsservice.com/?p=35246",
-      "title": "MPs are warned of ‘human rights catastrophe’ if Labour speeds ahead with scrapping ‘fit for work’ test",
-      "link": "https://www.disabilitynewsservice.com/mps-are-warned-of-human-rights-catastrophe-if-labour-speeds-ahead-with-scrapping-fit-for-work-test/",
-      "source": "DNS",
-      "outlet": "Disability News Service",
-      "published": "2026-12-10T17:43:04.000Z",
-      "summary": "MPs on a Commons committee have been warned of a potential “human rights catastrophe” if the Labour government goes ahead with plans to scrap the work capability assessment without suitable protection for disabled claima",
-      "category": "DWP",
-      "ago": "0d ago"
-    },
-    {
-      "id": "CBMitAFBVV95cUxOQ19CUGZ0SmpzSkdFc3dNOUF1STVYMG1oa3lWNlNoNm45UWYzZjlES0swcVZZMVZ1Q0JwNWcySm95emtEX19YOXpWWGQzV1VtaE9BUU0xWHBJR3R5YzRxdHFSRlQ0X3Q2STY1b0l3LWR4NlpvSk5XUS1HODE3d0R3d2Z2WVI0RHVCRjBQU04zSFJ0REppNkpaNjhNRm9vM1plckFzMDlqVDlVSVhsQWstR0lfang",
-      "title": "Healey Says UK Hasn’t Given Up on Cutting Soaring Benefits Bill - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ19CUGZ0SmpzSkdFc3dNOUF1STVYMG1oa3lWNlNoNm45UWYzZjlES0swcVZZMVZ1Q0JwNWcySm95emtEX19YOXpWWGQzV1VtaE9BUU0xWHBJR3R5YzRxdHFSRlQ0X3Q2STY1b0l3LWR4NlpvSk5XUS1HODE3d0R3d2Z2WVI0RHVCRjBQU04zSFJ0REppNkpaNjhNRm9vM1plckFzMDlqVDlVSVhsQWstR0lfang?oc=5",
-      "source": "Google News",
-      "outlet": "Google News Welfare Bill",
-      "published": "2026-12-10T16:50:25.000Z",
-      "summary": "Healey Says UK Hasn’t Given Up on Cutting Soaring Benefits Bill  Bloomberg",
-      "category": "Budget",
-      "ago": "0d ago"
-    },
-    {
-      "id": "CBMijgFBVV95cUxQX0ZTb0R6Q2RyQWZHdnFPamFYb2JkSmhxenhnOXJSb2w4eUE1X2Q4ME03aldnZklLVnlhODByTFJTNmhzRnNMWk04bkNXcF9RdGJVLVNEMEcxRTlpU1BCSFY1YTJZMnNCY2ZJQUZIWTEzY1IyRHNrTnZ3QXZqcnlFclFWMDlta29WczJFZlBn0gGTAUFVX3lxTE5FbWZyUld3TEVtaWc0UEdCc05mTEVLdFdfenRMeG1fZ2NrNmQ3TWp4N2hVVzlwbHROY0pfZlRYME53anRkQ2p4SFkzVmpqcGlPM3l4Y2lXSUdOXzYwRV9xWlE0c0V3WElqdVdrMlgyM1hQUTFkVEZRTVFRdEwtbU1Qdm9NbzNPbGVoY09sMko1QVdDaw",
-      "title": "DWP confirms 4 groups of Brits won't get Christmas Bonus - Daily Express",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0ZTb0R6Q2RyQWZHdnFPamFYb2JkSmhxenhnOXJSb2w4eUE1X2Q4ME03aldnZklLVnlhODByTFJTNmhzRnNMWk04bkNXcF9RdGJVLVNEMEcxRTlpU1BCSFY1YTJZMnNCY2ZJQUZIWTEzY1IyRHNrTnZ3QXZqcnlFclFWMDlta29WczJFZlBn0gGTAUFVX3lxTE5FbWZyUld3TEVtaWc0UEdCc05mTEVLdFdfenRMeG1fZ2NrNmQ3TWp4N2hVVzlwbHROY0pfZlRYME53anRkQ2p4SFkzVmpqcGlPM3l4Y2lXSUdOXzYwRV9xWlE0c0V3WElqdVdrMlgyM1hQUTFkVEZRTVFRdEwtbU1Qdm9NbzNPbGVoY09sMko1QVdDaw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-10T08:00:00.000Z",
-      "summary": "DWP confirms 4 groups of Brits won't get Christmas Bonus  Daily Express",
-      "category": "DWP",
-      "ago": "15d ago"
-    },
-    {
-      "id": "CBMiygFBVV95cUxPdFV6MXlGRklneFNsampqQ25xdVpxUk5hMTc5a280SjAyZzlDQUhkNWlJTVJYUmx6bDV1SFFpcllIelZWbHNBTHQzLU9yWlBMamlYWEN6Z0tESUtQNFpiNndvdjdPVEhXSTQ3QnRObUFPNzdaRFpSeDF0Y1A4Tkw0U3MtYmRjQmFCYllHRVB5REZnRV8xYUJQYUhvQ1RPWDZFOE11aElmeHVRdGFZUk85RmhZM05aeW8zYThaZ2luaE9OTThBaWFIMHln",
-      "title": "Milburn vs Timms – common ground and differences in the Government’s NEETs and PIP Reviews - LSE Blogs",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdFV6MXlGRklneFNsampqQ25xdVpxUk5hMTc5a280SjAyZzlDQUhkNWlJTVJYUmx6bDV1SFFpcllIelZWbHNBTHQzLU9yWlBMamlYWEN6Z0tESUtQNFpiNndvdjdPVEhXSTQ3QnRObUFPNzdaRFpSeDF0Y1A4Tkw0U3MtYmRjQmFCYllHRVB5REZnRV8xYUJQYUhvQ1RPWDZFOE11aElmeHVRdGFZUk85RmhZM05aeW8zYThaZ2luaE9OTThBaWFIMHln?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-10T08:00:00.000Z",
-      "summary": "Milburn vs Timms – common ground and differences in the Government’s NEETs and PIP Reviews  LSE Blogs",
-      "category": "PIP",
-      "ago": "16d ago"
-    },
-    {
-      "id": "CBMigAFBVV95cUxNTFlHNWgtcXpXWndSdFNHdHoyYlF1ang3clI2UFV0SWVXdFoyX0ZoM2E3SVdYdTVuZ1BjandHU3FtdFNKTGNjRzc4a2thSWlnczVQUzNyOGJ1dUNNQkw1QWZsZDJoOEVrMl9NZzRQaW40bDc1a0RXNDE3S24yWUVrSw",
-      "title": "The DWP £10 Christmas bonus is a farcical waste of taxpayer money - The i Paper",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFlHNWgtcXpXWndSdFNHdHoyYlF1ang3clI2UFV0SWVXdFoyX0ZoM2E3SVdYdTVuZ1BjandHU3FtdFNKTGNjRzc4a2thSWlnczVQUzNyOGJ1dUNNQkw1QWZsZDJoOEVrMl9NZzRQaW40bDc1a0RXNDE3S24yWUVrSw?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-10T08:00:00.000Z",
-      "summary": "The DWP £10 Christmas bonus is a farcical waste of taxpayer money  The i Paper",
-      "category": "DWP",
-      "ago": "18d ago"
-    },
-    {
-      "id": "CBMilAFBVV95cUxPa2hxUzBxR1pSQVcwaW9zTWE2R1MzdzJMUktKaEJXcnNibUFjYktQemZ4TnVjejhCQ0FYWkduUFdyWEZoOElwdGlfb0xXZ1UySEZENWl5WFFSSEFtNUpTdVQwMEY3NUVlejg1RFpBRUNkSDh5VFBoTzY5aURyMTN2QmVvOGwwQ1dmNUM0aTJJSkUyVFZS0gGaAUFVX3lxTE9KYlVJMXdLYzE5TmNkNkNGMnNGS2dEd0JPR0xvbm1yRkttT1EzZm9LWTZFZ0tVQnBIMW9OMVlNZWVLdlpxQWM3b1NrTEdMYTh1MVRYMlMyMzJjYkxtTVhEVW91eS1wMFZ2LWVsMk1ldGdNTy1mZzlrQjFJNkhRVTMyR0ZwcktxMmdHbWphekdfN2JDbGI1NlB2ZWc",
-      "title": "DWP and Capgemini partner to boost digital inclusion - Consultancy.uk",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2hxUzBxR1pSQVcwaW9zTWE2R1MzdzJMUktKaEJXcnNibUFjYktQemZ4TnVjejhCQ0FYWkduUFdyWEZoOElwdGlfb0xXZ1UySEZENWl5WFFSSEFtNUpTdVQwMEY3NUVlejg1RFpBRUNkSDh5VFBoTzY5aURyMTN2QmVvOGwwQ1dmNUM0aTJJSkUyVFZS0gGaAUFVX3lxTE9KYlVJMXdLYzE5TmNkNkNGMnNGS2dEd0JPR0xvbm1yRkttT1EzZm9LWTZFZ0tVQnBIMW9OMVlNZWVLdlpxQWM3b1NrTEdMYTh1MVRYMlMyMzJjYkxtTVhEVW91eS1wMFZ2LWVsMk1ldGdNTy1mZzlrQjFJNkhRVTMyR0ZwcktxMmdHbWphekdfN2JDbGI1NlB2ZWc?oc=5",
-      "source": "Google News",
-      "outlet": "Google News DWP Welfare",
-      "published": "2026-12-10T04:06:35.000Z",
-      "summary": "DWP and Capgemini partner to boost digital inclusion  Consultancy.uk",
-      "category": "DWP",
-      "ago": "3d ago"
     }
   ],
-  "lastUpdated": "2026-12-30T14:55:48.101Z"
+  "lastUpdated": "2026-12-31T15:08:21.920Z"
 }
